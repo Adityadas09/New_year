@@ -1,0 +1,1307 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#800000">
+
+    <title>Our Little Yearbook 💌</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@500;600;700&family=DM+Sans:wght@400;500;600;700;800&family=Cormorant+Garamond:wght@400;500;600;700&family=Caveat:wght@500;600;700&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+
+<!-- =================================
+     2027 COUNTDOWN LOCK
+================================= -->
+
+<div id="countdownLock">
+    <div class="countdown-content">
+
+        <p class="countdown-label">A little surprise is waiting ♡</p>
+
+        <h1>Something Special Awaits...</h1>
+
+        <p class="countdown-message">
+            This little yearbook will open when 2027 begins.
+            Until then, let the countdown begin! ❤️
+        </p>
+
+        <div class="timer">
+
+            <div>
+                <span id="days">00</span>
+                <small>Days</small>
+            </div>
+
+            <div>
+                <span id="hours">00</span>
+                <small>Hours</small>
+            </div>
+
+            <div>
+                <span id="minutes">00</span>
+                <small>Minutes</small>
+            </div>
+
+            <div>
+                <span id="seconds">00</span>
+                <small>Seconds</small>
+            </div>
+
+        </div>
+
+        <p class="countdown-footer">
+            🦋💌🦋
+        </p>
+
+    </div>
+</div>
+
+
+
+
+    <!-- =================================
+     OPENING COVER
+================================= -->
+
+    <section id="openingScreen">
+
+        <div class="cover-content">
+
+            <span class="small-label">
+                A little collection of memories
+            </span>
+
+            <h1>Our Little Yearbook 💌</h1>
+
+            <p>
+                Venkala unadhi maname le,
+                left lo nuvu ❤️ right lo ne 😂
+            </p>
+
+            <button id="enterButton" class="main-button">
+                Open Your Yearbook 💌 ♡
+            </button>
+
+        </div>
+
+    </section>
+
+
+    <!-- =================================
+     MAIN WEBSITE
+================================= -->
+
+    <main id="experience">
+
+
+        <!-- INTRODUCTION -->
+
+        <section class="intro-section">
+
+            <div class="intro-content">
+
+                <span class="small-label">
+                    A year full of little moments
+                </span>
+
+                <h1>2026 WRAP UP 💫🕊️</h1>
+
+                <p>
+                    Let's go back to the moments which are not
+                    just memory pages, but chapters of feelings ❤️
+                </p>
+
+                <div class="heart-decoration">♡.♡</div>
+
+            </div>
+
+        </section>
+
+
+        <!-- =================================
+         FAVOURITE SONG + CASSETTE
+    ================================= -->
+
+        <section class="video-section">
+
+            <div class="section-heading">
+
+                <span class="small-label">
+                    A memory worth replaying
+                </span>
+
+                <h2>
+                    Wrap up start chese mundhu
+                    ni fav song 🎧 vindhama? 🎶
+                </h2>
+
+                <p>
+                    E song nenu chala sarlu vinna and vinnta kuda
+                    kani lyrics naku ndhuko gurthu undhadhu 😂.
+                    <br>
+                </p>
+
+            </div>
+
+
+            <div class="video-music-layout">
+
+
+                <!-- VIDEO -->
+
+                <div class="main-video-frame">
+
+                    <video id="favoriteVideo" controls playsinline preload="metadata">
+
+                        <source src="assets/fav_video.mp4" type="video/mp4">
+
+                        Your browser does not support this video.
+
+                    </video>
+
+                </div>
+
+
+                <!-- CASSETTE + CD -->
+
+                <div class="cassette-area" id="cassetteArea">
+
+                    <div class="music-heading">
+
+                        <h3>A Favourite Song ♾️ ♡</h3>
+
+                    </div>
+
+
+                    <div class="cassette">
+
+                        <div class="cassette-label">
+                            OUR LITTLE MIX ♡
+                        </div>
+
+                        <div class="cassette-window">
+
+                            <div class="reel reel-left">
+                                <div class="reel-center"></div>
+                            </div>
+
+                            <div class="tape-line"></div>
+
+                            <div class="reel reel-right">
+                                <div class="reel-center"></div>
+                            </div>
+
+                        </div>
+
+                        <div class="cassette-bottom">
+                            <span>LOVE MIX</span>
+                            <span>SIDE A ♡</span>
+                        </div>
+
+                    </div>
+
+
+                    <!-- CD -->
+
+                    <div class="cd-container">
+
+                        <div class="cd">
+
+                            <div class="cd-rainbow"></div>
+
+                            <div class="cd-hole"></div>
+
+                        </div>
+
+                        <div class="cd-text">
+
+                            <strong>Favourite</strong>
+
+                            This feeling is different whenever
+                            this has been played because its always reminds me of you 🎶
+
+                            <br>♡♡
+
+                        </div>
+
+                    </div>
+
+
+                    <p class="playing-status" id="playingStatus">
+                        ♡ Waiting to play...
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <div class="continue-area">
+
+                <p>Ready to revisit our little memories?</p>
+
+                <button class="main-button scroll-button" data-target="memories">
+
+                    Explore our memories ↓
+
+                </button>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- =================================
+         MONTHLY MEMORIES
+    ================================= -->
+
+        <section class="memories-section" id="memories">
+
+            <div class="section-heading">
+
+                <span class="small-label">
+                    Chapter by chapter
+                </span>
+
+                <h2>A Small Recap of Small Moments 📖</h2>
+
+                <p>
+                    Scroll slowly. Every little memory has a story.
+                </p>
+
+            </div>
+
+
+            <!-- MARCH -->
+
+            <article class="memory-card march-card">
+
+                <div class="memory-image">
+
+                    <img src="assets/march.jpeg" alt="March memory" loading="lazy">
+
+                    <span class="photo-caption">
+                        March · 2026
+                    </span>
+
+                </div>
+
+
+                <div class="memory-content">
+
+                    <span class="month-label">
+                        CHAPTER 01 · MARCH
+                    </span>
+
+                    <h2>When I finally found the courage 🥀</h2>
+
+                    <p>
+                        March was the month when I finally messaged
+                        you again. But this time, it wasn't because
+                        of some post about Kokapet aunty 😂.
+                        This time, it was a message from one heart
+                        to another.
+                    </p>
+
+                    <p>
+                        It took me so long to gather the courage
+                        to send that apology, but every word came
+                        straight from my heart. Every single day,
+                        every little moment, I used to think about
+                        you. You were always somewhere in my thoughts,
+                        but somehow, I never had the guts to text you.
+                    </p>
+
+                    <p>
+                        I had so much to say, so many things I wanted
+                        to explain, and so many feelings I had kept
+                        inside. But in March, I finally did it.
+                    </p>
+
+                    <p>
+                        And that's how this year began — with a
+                        message I had been wanting to send for so long.
+                    </p>
+
+                </div>
+
+            </article>
+
+
+
+            <!-- MAY -->
+
+            <article class="memory-card may-card">
+
+                <div class="memory-image">
+
+                    <img src="assets/may.jpeg" alt="May memory" loading="lazy">
+
+                    <span class="photo-caption">
+                        May · 2026
+                    </span>
+
+                </div>
+
+
+                <div class="memory-content">
+
+                    <span class="month-label">
+                        CHAPTER 02 · MAY
+                    </span>
+
+                    <h2>
+                        Just a normal chat? Which turns out
+                        to an unfinished story 🦋
+                    </h2>
+
+                    <p>
+                        When we started talking this month,
+                        it wasn't just another normal conversation.
+                        There was anger, there was pain, and there
+                        were so many unanswered questions.
+                    </p>
+
+                    <p>
+                        It was about all the hurt you had gone
+                        through, all the blame you had to carry
+                        because of me, and all those nights when
+                        you cried because of everything that
+                        happened between us.
+                    </p>
+
+                    <p>
+                        But there's something you might not have
+                        known back then — I cried too.
+                        I missed you more than I could ever explain.
+                    </p>
+
+                    <p>
+                        Every time I visited a temple, you were
+                        one of the wishes I silently prayed for.
+                        I wanted things to become right between us,
+                        but somehow, I never found the courage
+                        to tell you any of it.
+                    </p>
+
+                    <p>
+                        There was so much hidden behind those
+                        conversations, more than the words
+                        we actually said.
+                    </p>
+
+                    <p>
+                        And that's how May was — a month of old pain,
+                        unspoken feelings, and conversations
+                        that were long overdue.
+                    </p>
+
+                </div>
+
+            </article>
+
+
+
+            <!-- SEPTEMBER -->
+
+            <article class="memory-card september-card">
+
+                <div class="memory-image">
+
+                    <img src="assets/september.jpeg" alt="September memory" loading="lazy">
+
+                    <span class="photo-caption">
+                        September · 2026
+                    </span>
+
+                </div>
+
+
+                <div class="memory-content">
+
+                    <span class="month-label">
+                        CHAPTER 03 · SEPTEMBER
+                    </span>
+
+                    <h2>A little blessing called destiny 🦋✨</h2>
+
+                    <p>
+                        And here comes September — a month that
+                        still feels like God's own plan.
+                    </p>
+
+                    <p>
+                        I had sent you a Snapchat friend request
+                        earlier, but somehow, my account never
+                        appeared to you. I don't even know why.
+                        But then came September 14th,
+                        Ganesh Chaturthi.
+                    </p>
+
+                    <p>
+                        That day, your account appeared again,
+                        and I sent you another request.
+                        Once again, I got the chance to talk to you.
+                    </p>
+
+                    <p>
+                        And honestly, something about that day
+                        felt different.
+                    </p>
+
+                    <p>
+                        Maybe it's because whenever we want to begin
+                        something good, we take Lord Ganesh's name
+                        first. And somehow, on Ganesh Chaturthi
+                        itself, I got another chance to reconnect
+                        with you.
+                    </p>
+
+                    <p>
+                        I don't know if it was coincidence or
+                        God's plan, but it genuinely felt special
+                        to me.
+                    </p>
+
+                    <p>
+                        September 14th is a date I'll remember
+                        for the rest of my life — because it gave
+                        me another chance to talk to someone
+                        I never really stopped missing.
+                    </p>
+
+                    <p>
+                        And that's how September showed me that
+                        sometimes, life gives you a second chance
+                        when you least expect it.
+                    </p>
+
+                </div>
+
+            </article>
+
+
+
+            <!-- NOVEMBER -->
+
+            <article class="memory-card november-card">
+
+                <div class="memory-image">
+
+                    <img src="assets/november.jpeg" alt="November memory" loading="lazy">
+
+                    <span class="photo-caption">
+                        November · 2026
+                    </span>
+
+                </div>
+
+
+                <div class="memory-content">
+
+                    <span class="month-label">
+                        CHAPTER 04 · NOVEMBER
+                    </span>
+
+                    <h2>Maybe there was a little connection 🪄♾️</h2>
+
+                    <p>
+                        This picture has two of my most important
+                        and loved things — one is my bike,
+                        and the other is that name.
+                    </p>
+
+                    <p>
+                        Let me tell you the little story behind it. 😂
+                    </p>
+
+                    <p>
+                        That day, I needed a particular plastic box
+                        for my mini project. I had decided to take
+                        that exact box with me, but no matter
+                        where I searched, I couldn't find it.
+                    </p>
+
+                    <p>
+                        Even Begum Bazaar was mostly closed that day.
+                        Almost every shop was shut, and I had
+                        almost lost hope of finding it.
+                    </p>
+
+                    <p>
+                        But somehow, just one shop was open.
+                    </p>
+
+                    <p>
+                        And guess what? The exact box I was looking
+                        for was available in that very shop!
+                    </p>
+
+                    <p>
+                        Now, look at the shop's name.
+                        Isn't it interesting?
+                    </p>
+
+                    <p>
+                        I don't know why, but I feel like I have
+                        some kind of connection with that name.
+                        Maybe it's just a coincidence, or maybe
+                        some little things in life have their own
+                        way of making us smile.
+                    </p>
+
+                    <p>
+                        And that's why this picture means a little
+                        more to me than what you can see in it.
+                    </p>
+
+                </div>
+
+            </article>
+
+
+
+            <!-- DECEMBER -->
+
+            <article class="memory-card december-card">
+
+                <div class="memory-image">
+
+                    <img src="assets/december.jpeg" alt="December memory" loading="lazy">
+
+                    <span class="photo-caption">
+                        December · 2026
+                    </span>
+
+                </div>
+
+
+                <div class="memory-content">
+
+                    <span class="month-label">
+                        CHAPTER 05 · DECEMBER
+                    </span>
+
+                    <h2>A month I'll always hold close to my heart ❤️</h2>
+
+                    <p>
+                        This is the month that will always have
+                        a special place in my heart.
+                    </p>
+
+                    <p>
+                        You might be wondering where I got this
+                        picture from. Well, you know how I can't
+                        really see your Instagram account, but
+                        somehow your profile picture is visible
+                        to me? So, I took it from there.
+                        I hope you don't mind. 😂❤️
+                    </p>
+
+                    <p>
+                        Remember the last time, when I couldn't
+                        give you anything personally, so I made
+                        a website for you instead? You once told
+                        me that you really liked it.
+                        And honestly, you have no idea how happy
+                        I felt when you said that.
+                    </p>
+
+                    <p>
+                        I was a little nervous about how you
+                        would react. I kept wondering whether
+                        you would like it or what you would think
+                        when you saw it.
+                    </p>
+
+                    <p>
+                        I could have simply asked AI to create
+                        a website for me in two minutes.
+                        But I didn't want that. I wanted something
+                        that actually carried my feelings,
+                        something that had a little piece of me
+                        in it. Haha code koncham AI nunchi
+                        tiskoni rasina 😂 but nen kuda dantlo
+                        chala changes chesina, motham AI em kadu 😂
+                    </p>
+
+                    <p>
+                        It wasn't just a website I wanted to give
+                        you. It was my way of expressing all the
+                        things I sometimes struggle to say in words.
+                    </p>
+
+                    <p>
+                        And now, here we are again, at the end
+                        of another year, with another little
+                        creation made just for you.
+                    </p>
+
+                    <p>
+                        Maybe that's what makes December
+                        so special to me.
+                    </p>
+
+                    <p class="special-line">
+                        Some gifts are made with code,
+                        but the feelings behind them can never
+                        be written in code ❤️
+                    </p>
+
+                    <p>
+                        And that's how December became the final
+                        and one of the most special chapters
+                        of my 2026.
+                    </p>
+
+                </div>
+
+            </article>
+
+
+            <div class="recap-end">
+
+                <h2>And that's our 2026... ♡</h2>
+
+                <p>
+                    Five months. So many feelings.
+                    One beautiful story.
+                </p>
+
+                <button class="main-button scroll-button" data-target="recap">
+
+                    See our year in pictures ↓
+
+                </button>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- =================================
+         PHOTO COLLAGE
+    ================================= -->
+
+        <section class="recap-section" id="recap">
+
+            <div class="section-heading">
+
+                <span class="small-label">
+                    Little moments, forever memories
+                </span>
+
+                <h2>Our Year in Pictures 📸</h2>
+
+                <p>
+                    A few frames from a year I'll always remember.
+                </p>
+
+            </div>
+
+
+            <div class="recap-grid">
+
+                <div class="photo-frame">
+                    <img src="assets/march.jpeg" alt="March" loading="lazy">
+                    <p>March 🌹♡</p>
+                </div>
+
+                <div class="photo-frame">
+                    <img src="assets/may.jpeg" alt="May" loading="lazy">
+                    <p>May 🌼♡</p>
+                </div>
+
+                <div class="photo-frame">
+                    <img src="assets/september.jpeg" alt="September" loading="lazy">
+                    <p>September 🌺♡</p>
+                </div>
+
+                <div class="photo-frame">
+                    <img src="assets/november.jpeg" alt="November" loading="lazy">
+                    <p>November 🦋♡</p>
+                </div>
+
+                <div class="photo-frame">
+                    <img src="assets/december.jpeg" alt="December" loading="lazy">
+                    <p>December 🌟♡</p>
+                </div>
+
+            </div>
+
+
+            <div class="collage-message">
+
+                <h2>Our Little World ♡</h2>
+
+                <p>
+                    Here's to another year of memories,
+                    little moments and beautiful feelings.
+                </p>
+
+                <button class="main-button scroll-button" data-target="finalMessage">
+
+                    One last thing for you... ♡
+
+                </button>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- =================================
+         FINAL QUESTION
+    ================================= -->
+
+        <section class="final-section" id="finalMessage">
+
+            <div class="final-box">
+
+                <span class="small-label">
+                    Before you leave...
+                </span>
+
+                <h2 class="telugu-question">
+
+                    Last ki okavela niku anipisthe...
+                    enduku idhantha chesthunnav?
+
+                </h2>
+
+                <p>
+                    "Why are you doing all this?"
+                </p>
+
+                <p>
+                    Maybe this question crossed your mind
+                    at least once...
+                </p>
+
+
+                <button id="letterButton" class="main-button">
+
+                    If you have that question in your mind,
+                    then here's my answer ♡
+
+                </button>
+
+            </div>
+
+
+
+            <!-- LETTER -->
+
+            <div class="reply-content" id="replyContent">
+
+                <div class="envelope">💌</div>
+
+                <span class="small-label">
+                    A little something from my heart
+                </span>
+
+                <h2>One Last Message...</h2>
+
+                <p class="letter-intro">
+                    Before you leave, there's something
+                    I want you to read.
+                </p>
+
+
+                <div class="conversation">
+
+                    <p class="question">
+                        👩🏻: Why are you doing all this for me?
+                        I'm not even that important to you!!
+                    </p>
+
+                    <p class="reply-heading">
+                        My reply to this... 🧎🏻
+                    </p>
+
+                    <p class="letter-text">
+                        Because you don't have to be important
+                        to the whole world to be important to me.
+
+                        Some people become special without even
+                        realising it. And you're one of those people.
+
+                        I don't need a reason to make you smile.
+                        Sometimes, just seeing you happy
+                        is enough for me.
+
+                        ❤️
+                    </p>
+
+                </div>
+
+
+                <div class="last-video-heading">
+
+                    <h2>For You... ❤️</h2>
+
+                    <p>
+                        Niku anpichindhi anko ndhuku na kosam
+                        edhi antha chesthunav I'm not even that
+                        important to you, then just listen to this.
+                    </p>
+
+                </div>
+
+
+                <div class="reply-video">
+
+                    <video id="replyVideo" controls playsinline preload="metadata">
+
+                        <source src="assets/reply.mp4" type="video/mp4">
+
+                        Your browser does not support video playback.
+
+                    </video>
+
+                </div>
+
+
+                <button id="replayButton" class="main-button replay-button">
+
+                    Watch Again ↻
+
+                </button>
+
+                <p class="video-footer">
+                    Made with all my heart. ♡
+                </p>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- =================================
+         FOOTER
+    ================================= -->
+
+        <footer>
+
+            <p>
+                <b>Thank you for being a part of my 2026</b>
+                ❤️❤️
+            </p>
+
+            <p class="footer-small">
+                Some memories never really end. ♡
+            </p>
+
+        </footer>
+
+
+    </main>
+
+    <!-- CINEMATIC FINAL SURPRISE -->
+    <section id="cinemaSurprise">
+        <div class="cinema-lights"></div>
+
+        <div class="cinema-content">
+            <p class="cinema-small-text">ONE LAST THING...</p>
+
+            <h1> YOU HAVE ASKED ONCE, WHAT DO YOU WANT? </h1>
+
+            <p class="cinema-subtitle">
+                E tho song cheptha chudu.
+            </p>
+
+            <button id="cinemaRevealButton">
+                What I want is... <span>♥</span>
+            </button>
+        </div>
+    </section>
+
+    <section id="finalCinema">
+        <div class="cinema-vignette"></div>
+        <div class="cinema-spotlight"></div>
+
+        <div class="theatre-curtain curtain-left"></div>
+        <div class="theatre-curtain curtain-right"></div>
+
+        <div class="theatre-content">
+            <p class="theatre-label">A FINAL MOMENT JUST FOR YOU ❤️</p>
+
+            <div class="movie-screen">
+                <video id="finalVideo" controls playsinline preload="metadata">
+                    <source src="assets/finalvideo.mp4" type="video/mp4">
+                    Your browser does not support video playback.
+                </video>
+            </div>
+
+            <p class="theatre-caption">
+                Some feelings are better shown than explained.
+            </p>
+
+            <button id="watchAgainButton">
+                ↻ Watch Again
+            </button>
+        </div>
+    </section>
+    <!-- =====================================
+     CINEMATIC LETTER SURPRISE
+===================================== -->
+
+    <section id="cinematicLetter">
+        <div class="scrapbook-decor" aria-hidden="true">
+
+            <div class="scrapbook-filmstrip">♥ &nbsp; ♥ &nbsp; ♥ &nbsp; ♥</div>
+
+            <div class="scrapbook-photos">
+                <img src="assets/cover.jpeg" alt="">
+                <img src="assets/september.jpeg" alt="">
+                <img src="assets/december.jpeg" alt="">
+            </div>
+
+            <div class="scrapbook-rose">🌹</div>
+
+            <div class="scrapbook-cassette">
+                <span>Our Little Yearbook ♡</span>
+                <div class="cassette-holes">◉ ━━━ ◉</div>
+            </div>
+
+        </div>
+
+        <div class="letter-intro" id="letterIntro">
+
+            <p class="intro-small">ONE LAST THING...</p>
+
+            <h1>
+                Before this year ends,<br>
+                there's something I never told you.
+            </h1>
+
+            <p class="intro-bottom">
+                something I've kept to myself for a long time, but I want you to know it now.
+            </p>
+
+        </div>
+
+
+        <!-- ENVELOPE -->
+
+        <div class="letter-envelope-area" id="letterEnvelopeArea">
+
+            <div class="envelope-wrapper" id="envelopeWrapper">
+
+                <div class="envelope-body">
+
+                    <div class="envelope-back"></div>
+
+                    <div class="letter-inside">
+                        <span>For you Pooja ❤️</span>
+                    </div>
+
+                    <div class="envelope-front"></div>
+
+                    <div class="envelope-flap"></div>
+
+                    <div class="wax-seal" id="waxSeal">
+                        ♥
+                    </div>
+
+                </div>
+
+            </div>
+
+            <p class="envelope-caption">
+                THE UNSPOKEN FEELINGS OF MY HEART....
+            </p>
+
+            <button id="openCinematicLetter">
+                Open Your Letter ♡
+            </button>
+
+        </div>
+
+
+        <!-- THE ACTUAL LETTER -->
+
+        <div class="cinematic-letter-paper" id="cinematicLetterPaper">
+
+            <div class="paper-top">
+                <span>Something which I've kept to myself...</span>
+
+                <h2>To My Pooja ♡</h2>
+
+                <p>31 December 2026</p>
+
+                <div class="paper-heart">♡</div>
+            </div>
+
+
+            <div class="paper-content">
+
+                <p>The people who know about you they still asks me, even know,"Do you still love her?"</p>
+
+                <p>And the people who know about me says, "I know you still love her. So why don't you go back to her?
+                    Why don't you try to restart everything?"</p>
+
+                <p>But here's the untold answer I've been keeping to myself.</p>
+
+                <p class="letter-highlight">Yeah, I do. I still love her.</p>
+
+                <p>But if you're asking why I don't just go back and restart everything, trust me, it's not as easy as
+                    it looks.</p>
+
+                <p class="letter-highlight">Ndhuku ante...</p>
+
+                <p>See, to be honest, my love was never perfect, but it was always genuine. Back then, I used to believe
+                    that my love was real, and I wanted everything between us to be perfect. I had expectations from
+                    you, too. Maybe too many. I expected that you would never do anything that could break my heart,
+                    that you would understand me without me having to explain everything, and that you would always
+                    consider my feelings before doing something.</p>
+
+                <p>But as time passed, those very expectations started hurting me. Still, I held on. I kept telling
+                    myself that everything would eventually be alright, that things would get better, and that maybe
+                    tomorrow would be different.</p>
+
+                <p>But things weren't getting better. Instead, they were getting worse day by day.</p>
+
+                <p>And I know I wasn't completely right either. Na thappu kuda undhi. I was your man, and I believed it
+                    was my responsibility to guide you when you were wrong, to make you understand things, and to tell
+                    you when something was hurting me. But instead, I kept expecting you to understand everything on
+                    your own.</p>
+
+                <p>I thought maybe someday you would stop for a moment and think, "He's doing so much for me. Is
+                    something I'm doing hurting him? Am I making him feel bad? Is he okay? Maybe I should understand
+                    what he's trying to tell me."</p>
+
+                <p>I had a small expectation that at least once, you would notice what I was going through and ask me if
+                    I was okay. But you didn't. And I never properly communicated my feelings or corrected things when I
+                    should have. That was my mistake, too.</p>
+
+                <p>Just like your actions hurt me, my actions, especially my decision to separate, hurt you. Maybe even
+                    more than I could understand at that time.</p>
+
+                <p>You never expected that decision from me. And honestly, even I never thought I would reach a point
+                    where I would make such a decision.</p>
+
+                <p>But if you remember, I asked you so many times, "Exams ayipoyaka okkasari kaludham,kaludham please. I want to
+                    talk to you face to face."</p>
+
+                <p>I genuinely wanted us to sit together, talk about everything, understand each other's feelings and
+                    sort things out. Somewhere in my heart, I believed that if we had just one proper conversation in
+                    person, maybe things would have been different. Maybe I wouldn't have taken that decision at all.
+                </p>
+
+                <p>But that conversation never happened.</p>
+
+                <p>And eventually, I did the one thing I had always promised myself I would never do.</p>
+
+                <p class="letter-highlight">I left.</p>
+
+                <p>I was angry, I was hurt, I was mentally exhausted, and everything around me was falling apart. Things
+                    were getting worse day by day. We were fighting almost every day, and the words we exchanged during
+                    those fights kept hurting us both. I wasn't thinking clearly anymore.</p>
+
+                <p>And in that moment, I made the stupidest decision of my life.</p>
+
+                <p class="letter-highlight">I choose separation when what we probably needed was understanding.</p>
+
+                <p>But by the time I realised what I had actually done, it was already too late.</p>
+
+                <p>I didn't even have your personal number back then because you were using your mother's phone. The
+                    number I had on WhatsApp wasn't even yours; adhi me mummy dha ledha me daddy ga kuda telidu a number ante nuv me freshers mundhu nuvu oka remixsong petinav chudu e song paina dance chestha ami .</p>
+
+                <p>And honestly, I didn't have the courage to approach you either.</p>
+
+                <p>Em ani matladuthunde appudu?</p>
+
+                <p>"Forget everything I did. Let's get back into a relationship"?</p>
+
+                <p>No. I couldn't.</p>
+
+                <p>Because if I was hurt, I had also hurt you. If I had lost my trust in loving someone so deeply, maybe
+                    you had also lost your trust because of what I did.</p>
+
+                <p>A mokham tho nenu ni degara osthunde matladu ani...</p>
+
+                <p>I didn't know what to say, how to explain myself, or how to make things right.</p>
+
+                <p>So I stayed silent.</p>
+
+                <p>I used to check your Instagram posts almost every day. And sometimes, even when I saw you smiling in
+                    your pictures, nenu ankutundu whether you were really happy or whether there was a lot of pain
+                    hidden behind that smile.</p>
+
+                <p>Maybe I was wrong. Maybe I was just overthinking. But somewhere, I still cared about how you were
+                    doing, even when I had no right to ask.</p>
+
+                <p>And then, one day, I finally gathered the courage to message you.</p>
+
+                <p>You started talking to me again, but it wasn't the same as before. Even though we still talk, I know
+                    how talkative you used to be. I remember how we could talk about absolutely anything and never run
+                    out of things to say.</p>
+
+                <p>But now, things are different. You don't talk as much as you used to.</p>
+
+                <p>And honestly, I understand why.</p>
+
+                <p>After everything that happened, why would you talk to me the way you once did? Why would you give me
+                    the same place in your life again?</p>
+
+                <p>I don't expect you to.</p>
+
+                <p>But nijam cheppali ante, even today, when I ask myself one question, the answer is always the same.
+                </p>
+
+                <p class="letter-highlight">"Do you still love her?"</p>
+
+                <p>And my answer is yes.</p>
+
+                <p class="letter-highlight">Man, I still love her. She's someone I once imagined my entire life with.
+                </p>
+
+                <p>Whenever the topic of love, pyaar, relationships or someone's special person comes up, I don't know
+                    why, but my thoughts somehow find their way back to you. Even when I'm not intentionally thinking
+                    about you, something reminds me of you.</p>
+
+                <p class="letter-highlight">It's always you.</p>
+
+                <p>But there's something I've understood with time.</p>
+
+                <p>Loving someone and trusting someone, being able to prioritise them over everyone else are two different things.</p>
+
+                <p>And having feelings for someone doesn't automatically mean that all the hurt, doubts and broken trust
+                    will disappear.</p>
+
+                <p>That's the biggest question mark between us today.</p>
+
+                <p>I still love you very much. But when it comes to trust, priorities and whether we can genuinely make
+                    things work again, I don't have all the answers.</p>
+
+                <p>And I don't think we can find those answers in a single conversation.</p>
+
+                <p>Only time can tell, provided we both make an effort.</p>
+
+                <p>Because a strong and long-lasting relationship needs a strong foundation. And that foundation is
+                    trust, understanding, communication and consistency.</p>
+
+                <p>Trust cheyali ante time kavali okkariki time evali. And this time, I don't want us to rush anything. I don't want us to
+                    make promises just because we miss each other. I want us to understand each other, slowly rebuild
+                    what was broken and see whether we can become something beautiful again.</p>
+
+                <p>And there's one more thing I want to tell you.</p>
+
+                <p>Even today, I feel like talking to you every day nitho daily matladali ani anpisthadhi. Sometimes you reply late, but still, I wait for
+                    your messages. Sometimes you see my messages and leave them unanswered, but even then, I find myself
+                    wanting to see a message from you.</p>
+
+                <p>I don't know what to call this feeling anymore.</p>
+
+                <p>Maybe it's love. Maybe it's attachment. Maybe it's the memories. Or maybe it's simply that a part of
+                    me never really moved on from you.</p>
+
+                <p>I don't know.</p>
+
+                <p>But one thing I know for sure is that I still care.</p>
+
+                <p>And before asking you anything about our future, there's something I want to say from the bottom of
+                    my heart.</p>
+
+                <p class="letter-highlight">I'm sorry.</p>
+
+                <p>I'm sorry for the things I said, the things I did, the way I handled situations and especially for
+                    the decision I made without giving us one last proper chance to understand each other.</p>
+
+                <p>I know saying sorry won't change what happened. I know the past cannot be rewritten, and I can't undo
+                    the pain I caused you.</p>
+
+                <p>But maybe we don't have to let our past decide what our future should look like.</p>
+
+                <p>Instead of continuously thinking about what went wrong and allowing those memories to disturb our
+                    present, maybe we can slowly learn to let go of the hurt, understand our mistakes and make better
+                    memories.</p>
+
+                <p>I'm not saying we should forget everything that happened. I'm saying we should learn from it.</p>
+
+                <p>Because if two people genuinely want something to work, they shouldn't just hold on to the beautiful
+                    memories. They should also learn how to deal with the difficult ones.</p>
+
+                <p>I don't know what the future holds for us. I don't know whether things will ever become the way they
+                    used to be. And I don't want to give you false promises or expect you to forget everything
+                    overnight.</p>
+
+                <p>But I do know that if we ever decide to give this another chance, I want us to do it differently this
+                    time.</p>
+
+                <p class="letter-highlight">
+                    With more understanding.<br>
+                    With honest conversations.<br>
+                    With efforts from both sides.<br>
+                    And most importantly, with trust.
+                </p>
+
+                <p>I don't want the old relationship back just to repeat the same mistakes. If we ever start again, I
+                    want us to build something better than what we had before.</p>
+
+                <p>And now, after keeping so many things inside my heart for so long, I finally want to ask you
+                    something.</p>
+
+                <p>Actually, Aditya is asking his Pooja...</p>
+
+                <p class="letter-final-question">
+                    "Would you like to start a new journey with me in 2027?"
+                </p>
+
+                <p>Not necessarily by forgetting everything that happened, but by giving ourselves a chance to create
+                    something better, something healthier and something more beautiful than before.</p>
+
+                <p>I'd love if you be my first beautiful moment of my 2027.</p>
+
+                <p>And please, don't feel pressured to answer immediately. You can say yes, you can say no, or you can
+                    simply say that you need some time to think about it.</p>
+
+                <p>I'll respect your answer, whatever it may be.</p>
+
+                <p>I just didn't want another year to begin with this question still hidden inside my heart.</p>
+
+                <p>I don't know if we are meant to be together again, but if there's even a little possibility of
+                    creating something beautiful together, I'd love to give it an honest chance.</p>
+
+                <p>
+                    
+                    okvela niku anipisthe, let's start a new journey together in 2027. ❤️
+                    and if you don't feel the same way, I still wish you a beautiful year ahead.
+                    May 2027 bring you happiness, success and all the love you deserve. ❤️
+
+                     <img src="assets/cover1.jpeg" alt="">
+                     Happy New Year Pooja
+                </p>
+
+            </div>
+
+            <div class="paper-footer">
+                <span>If god allows we will recreate this picture ♡♡♡...</span>
+                <span>♡</span>
+            </div>
+
+        </div>
+
+    </section>
+    <script src="script.js"></script>
+</body>
+
+</html>

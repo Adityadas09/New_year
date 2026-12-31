@@ -1,0 +1,3554 @@
+
+:root {
+    --cream: #fff8f5;
+    --maroon: #800000;
+    --deep-maroon: #560000;
+    --rose: #b85b68;
+    --gold: #c99b62;
+    --dark: #321522;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    width: 100%;
+    min-height: 100vh;
+    background: var(--maroon);
+    color: var(--dark);
+    font-family: 'DM Sans', sans-serif;
+    font-size: 17px;
+    overflow-x: hidden;
+}
+
+img, video {
+    max-width: 100%;
+}
+
+button {
+    font-family: inherit;
+    cursor: pointer;
+}
+
+section {
+    width: 100%;
+    padding: 90px 6%;
+}
+
+.small-label {
+    display: inline-block;
+    color: #f1cbd7;
+    text-transform: uppercase;
+    letter-spacing: 3px;
+    font-size: 1rem;
+    font-weight: 700;
+    margin-bottom: 17px;
+}
+
+.main-button {
+    padding: 16px 30px;
+    border: 1px solid var(--deep-maroon);
+    border-radius: 40px;
+    background: var(--deep-maroon);
+    color: white;
+    font-size: 1rem;
+    font-weight: 600;
+    transition: .3s ease;
+    line-height: 1.5;
+}
+
+.main-button:hover {
+    background: white;
+    color: var(--deep-maroon);
+    transform: translateY(-3px);
+    box-shadow: 0 8px 20px rgba(0,0,0,.15);
+}
+
+/* =================================
+   COUNTDOWN LOCK
+================================= */
+
+#countdownLock {
+    position: fixed;
+    inset: 0;
+    z-index: 999999;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+
+    background:
+        linear-gradient(
+            rgba(45,0,0,.48),
+            rgba(45,0,0,.72)
+        ),
+        url('assets/cover.jpeg') center / cover no-repeat;
+
+    text-align: center;
+}
+
+.countdown-content {
+    width: min(100%, 850px);
+    padding: clamp(25px, 5vw, 60px);
+    border-radius: 28px;
+
+    background: rgba(255,255,255,.84);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+
+    border: 1px solid rgba(255,255,255,.9);
+    box-shadow: 0 20px 60px rgba(0,0,0,.3);
+
+    color: var(--deep-maroon);
+}
+
+.countdown-label {
+    font-size: 1rem;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    font-weight: 700;
+    margin-bottom: 20px;
+}
+
+.countdown-content h1 {
+    font-size: clamp(2rem,5vw,3.5rem);
+    margin-bottom: 20px;
+}
+
+.countdown-message {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: clamp(1.3rem,3vw,1.8rem);
+    line-height: 1.6;
+    margin-bottom: 30px;
+}
+
+.timer {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 14px;
+}
+
+.timer div {
+    min-width: 105px;
+    padding: 18px 12px;
+    border-radius: 15px;
+    background: var(--maroon);
+    color: white;
+}
+
+.timer span {
+    display: block;
+    font-size: clamp(2rem,5vw,3rem);
+    font-weight: 700;
+    font-variant-numeric: tabular-nums;
+}
+
+.timer small {
+    display: block;
+    margin-top: 8px;
+    font-size: .9rem;
+    letter-spacing: 1px;
+}
+
+.countdown-footer {
+    margin-top: 28px;
+    font-size: 1.1rem;
+    font-weight: 700;
+}
+
+
+
+/* =================================
+   OPENING SCREEN
+================================= */
+
+#openingScreen {
+    width: 100%;
+    min-height: 100vh;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+
+    padding: 30px 20px;
+
+    background-color: var(--maroon);
+    background-image: url('assets/cover.jpeg');
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+
+.cover-content {
+    width: min(100%, 950px);
+    padding: clamp(25px,5vw,65px);
+
+    color: var(--deep-maroon);
+
+    background: rgba(255,255,255,.76);
+    backdrop-filter: blur(8px);
+    -webkit-backdrop-filter: blur(8px);
+
+    border: 1px solid rgba(255,255,255,.85);
+    border-radius: 28px;
+
+    box-shadow: 0 18px 55px rgba(28,8,17,.24);
+
+    animation: openingFade 1.5s ease both;
+}
+
+.cover-content .small-label {
+    color: var(--deep-maroon);
+    font-size: 1rem;
+}
+
+.cover-content h1 {
+    font-size: clamp(2.8rem,7vw,5rem);
+    font-weight: 800;
+    line-height: 1.15;
+    margin-bottom: 22px;
+    letter-spacing: -1px;
+}
+
+.cover-content p {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: clamp(1.5rem,3vw,2.2rem);
+    font-weight: 600;
+    margin-bottom: 30px;
+    line-height: 1.5;
+}
+
+@keyframes openingFade {
+    from {
+        opacity: 0;
+        transform: translateY(25px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* =================================
+   MAIN WEBSITE
+================================= */
+
+#experience {
+    display: none;
+    width: 100%;
+}
+
+#experience.show {
+    display: block;
+    animation: pageFade .9s ease both;
+}
+
+@keyframes pageFade {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+/* =================================
+   INTRODUCTION
+================================= */
+
+.intro-section {
+    min-height: 82vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+
+    background: linear-gradient(
+        135deg,
+        #800000,
+        #560000
+    );
+}
+
+.intro-content {
+    width: min(100%,1050px);
+    padding: clamp(30px,5vw,70px);
+
+    border-radius: 30px;
+
+    background: rgba(255,255,255,.78);
+    backdrop-filter: blur(9px);
+
+    border: 1px solid rgba(255,255,255,.88);
+    box-shadow: 0 18px 55px rgba(35,0,0,.25);
+}
+
+.intro-content .small-label {
+    color: var(--maroon);
+}
+
+.intro-section h1 {
+    font-size: clamp(2.5rem,6vw,5rem);
+    color: var(--maroon);
+    margin-bottom: 25px;
+    line-height: 1.2;
+}
+
+.intro-section p {
+    max-width: 850px;
+    margin: auto;
+    color: #4a1010;
+    font-family: 'Cormorant Garamond', serif;
+    font-size: clamp(1.5rem,2.8vw,2.1rem);
+    line-height: 1.7;
+}
+
+.heart-decoration {
+    color: var(--maroon);
+    font-size: 2.5rem;
+    margin-top: 25px;
+}
+
+/* =================================
+   COMMON SECTION HEADINGS
+================================= */
+
+.section-heading {
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.section-heading h2 {
+    color: var(--cream);
+    font-size: clamp(2rem,4.5vw,3.4rem);
+    margin-bottom: 15px;
+    line-height: 1.3;
+}
+
+.section-heading p {
+    color: #f0dce3;
+    line-height: 1.7;
+    font-size: 1.05rem;
+}
+
+/* =================================
+   FAVOURITE VIDEO SECTION
+================================= */
+
+.video-section {
+    background: var(--maroon);
+    padding: 75px 4%;
+}
+
+.video-music-layout {
+    width: 100%;
+    max-width: 1650px;
+    margin: auto;
+
+    display: grid;
+    grid-template-columns:
+        minmax(0,1.35fr)
+        minmax(0,.95fr);
+
+    align-items: stretch;
+    gap: 35px;
+}
+
+/* LEFT VIDEO */
+
+.main-video-frame {
+    width: 100%;
+    min-width: 0;
+    align-self: center;
+    padding: 15px;
+
+    background: rgba(255,255,255,.95);
+    border: 2px solid white;
+    border-radius: 25px;
+
+    box-shadow: 0 18px 45px rgba(30,0,0,.25);
+}
+
+.main-video-frame video {
+    display: block;
+    width: 100%;
+    aspect-ratio: 16/9;
+    object-fit: contain;
+    background: #1e1519;
+    border-radius: 15px;
+}
+
+/* RIGHT CASSETTE AREA */
+
+.cassette-area {
+    width: 100%;
+    min-width: 0;
+    padding: 35px 25px;
+
+    border-radius: 28px;
+
+    background: rgba(255,255,255,.10);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+
+    border: 1.5px solid rgba(255,255,255,.65);
+
+    box-shadow:
+        0 18px 45px rgba(35,0,0,.22),
+        inset 0 1px 12px rgba(255,255,255,.12);
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 27px;
+}
+
+.music-heading {
+    text-align: center;
+}
+
+.music-heading h3 {
+    font-family: 'Dancing Script', cursive;
+    font-size: clamp(2rem,3vw,2.8rem);
+    color: var(--cream);
+}
+
+/* CASSETTE */
+
+.cassette {
+    width: 100%;
+    max-width: 450px;
+    aspect-ratio: 1.55/1;
+
+    position: relative;
+    border-radius: 22px;
+    padding: 18px;
+
+    background: linear-gradient(
+        145deg,
+        #a44b5e,
+        #720000 55%,
+        #4d0000
+    );
+
+    border: 6px solid rgba(255,255,255,.28);
+
+    box-shadow:
+        inset 0 4px 12px rgba(255,255,255,.55),
+        inset 0 -5px 12px rgba(0,0,0,.25),
+        0 15px 30px rgba(35,0,0,.3);
+}
+
+.cassette-label {
+    width: 100%;
+    height: 22%;
+    border-radius: 8px;
+
+    background: #fff4f0;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    color: var(--deep-maroon);
+    font-family: 'Dancing Script', cursive;
+    font-size: clamp(1rem,2vw,1.6rem);
+    font-weight: 700;
+}
+
+.cassette-window {
+    width: 100%;
+    height: 54%;
+    margin-top: 10px;
+
+    border-radius: 12px;
+    background: linear-gradient(145deg,#26141d,#10090d);
+
+    border: 5px solid #f9dce4;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+
+    position: relative;
+    overflow: hidden;
+}
+
+.reel {
+    width: clamp(45px,5vw,72px);
+    height: clamp(45px,5vw,72px);
+    border-radius: 50%;
+
+    background: radial-gradient(
+        circle,
+        #f8e9ed 0 12%,
+        #b85b68 13% 23%,
+        #d8a7b6 24% 38%,
+        #560000 39% 45%,
+        #9b0000 46% 100%
+    );
+
+    border: 4px solid #fbe8ee;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+}
+
+.reel::before,
+.reel::after {
+    content: "";
+    position: absolute;
+    width: 4px;
+    height: 75%;
+    background: #560000;
+    border-radius: 4px;
+}
+
+.reel::after {
+    transform: rotate(90deg);
+}
+
+.reel-center {
+    width: 14px;
+    height: 14px;
+    border-radius: 50%;
+    background: white;
+    z-index: 2;
+}
+
+.tape-line {
+    position: absolute;
+    height: 5px;
+    width: 35%;
+    background: #c18a9c;
+    border-radius: 10px;
+}
+
+.cassette-bottom {
+    height: 12%;
+    margin-top: 8px;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    color: white;
+    font-size: .8rem;
+    letter-spacing: 2px;
+}
+
+/* CD */
+
+.cd-container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    width: 100%;
+}
+
+.cd {
+    width: 155px;
+    height: 155px;
+    flex-shrink: 0;
+    border-radius: 50%;
+    position: relative;
+
+    background: radial-gradient(
+        circle,
+        #111 0%,
+        #222 9%,
+        #bfc3c7 10%,
+        #f4f4f4 13%,
+        #777d82 16%,
+        #e5e7e8 21%,
+        #44494e 25%,
+        #c7cbce 32%,
+        #666b70 40%,
+        #e1e3e5 48%,
+        #555a60 56%,
+        #c8cbce 65%,
+        #373b40 76%,
+        #bfc2c5 88%,
+        #292d31 100%
+    );
+
+    border: 5px solid #dfe2e4;
+
+    box-shadow:
+        0 9px 22px rgba(0,0,0,.35),
+        inset 0 0 12px rgba(255,255,255,.65);
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.cd-rainbow {
+    position: absolute;
+    inset: 9px;
+    border-radius: 50%;
+    border: 2px solid rgba(255,255,255,.55);
+
+    background:
+        repeating-radial-gradient(
+            circle,
+            transparent 0 4px,
+            rgba(20,20,20,.15) 5px 6px,
+            rgba(255,255,255,.25) 7px 8px
+        ),
+        conic-gradient(
+            from 0deg,
+            rgba(255,255,255,.35),
+            rgba(0,0,0,.2),
+            rgba(255,255,255,.45),
+            rgba(0,0,0,.15),
+            rgba(255,255,255,.35)
+        );
+}
+
+.cd-hole {
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+
+    background: radial-gradient(
+        circle,
+        #800000 0 30%,
+        #d9d9d9 33% 65%,
+        #555 68% 100%
+    );
+
+    border: 3px solid #f2f2f2;
+    z-index: 2;
+}
+
+.cd-text {
+    color: #f7e8ed;
+    font-size: .95rem;
+    line-height: 1.7;
+}
+
+.cd-text strong {
+    display: block;
+    font-family: 'Dancing Script', cursive;
+    font-size: 2rem;
+}
+
+/* PLAYING EFFECT */
+
+.cassette-area.playing .reel {
+    animation: spinReel 1.2s linear infinite;
+}
+
+.cassette-area.playing .cd {
+    animation: spinCD 3s linear infinite;
+}
+
+@keyframes spinReel {
+    to { transform: rotate(360deg); }
+}
+
+@keyframes spinCD {
+    to { transform: rotate(360deg); }
+}
+
+.playing-status {
+    color: white;
+    font-size: 1.1rem;
+    text-align: center;
+    font-weight: 600;
+    min-height: 22px;
+}
+
+.cassette-area.playing .playing-status {
+    animation: pulseStatus 1.5s ease-in-out infinite;
+}
+
+@keyframes pulseStatus {
+    50% { opacity: .55; }
+}
+
+.continue-area {
+    text-align: center;
+    margin-top: 55px;
+    color: var(--cream);
+}
+
+.continue-area p {
+    margin-bottom: 20px;
+    font-size: 1.2rem;
+}
+
+/* =================================
+   MONTHLY MEMORIES
+================================= */
+
+.memories-section {
+    background: linear-gradient(
+        180deg,
+        #800000,
+        #700000
+    );
+}
+
+.memory-card {
+    width: 100%;
+    max-width: 1400px;
+    margin: 0 auto 75px;
+    padding: 35px;
+
+    border-radius: 24px;
+    background: white;
+
+    box-shadow: 0 12px 35px rgba(0,0,0,.13);
+
+    display: grid;
+    grid-template-columns: minmax(0,1fr) minmax(0,1fr);
+    align-items: center;
+    gap: 45px;
+
+    opacity: 0;
+    transform: translateY(35px);
+    transition: opacity .8s ease, transform .8s ease;
+}
+
+.memory-card.visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.memory-card:nth-of-type(even) .memory-image {
+    order: 2;
+}
+
+/* MONTH FRAME COLOURS */
+
+.march-card .memory-image {
+    background: #720000;
+}
+
+.may-card .memory-image {
+    background: #5c0000;
+}
+
+.september-card .memory-image {
+    background: #750000;
+}
+
+.november-card .memory-image {
+    background: #570000;
+}
+
+.december-card .memory-image {
+    background: #6b0000;
+}
+
+/* PHOTO */
+
+.memory-image {
+    position: relative;
+    width: 100%;
+    padding: 15px 15px 48px;
+
+    border-radius: 5px;
+    box-shadow: 0 10px 24px rgba(60,30,45,.14);
+
+    transform: rotate(-1.5deg);
+    overflow: hidden;
+}
+
+.memory-card:nth-of-type(even) .memory-image {
+    transform: rotate(1.5deg);
+}
+
+.memory-image img {
+    display: block;
+    width: 100%;
+    height: 500px;
+    object-fit: contain;
+    background: rgba(255,255,255,.25);
+    border-radius: 3px;
+}
+
+.photo-caption {
+    position: absolute;
+    bottom: 10px;
+    left: 0;
+    width: 100%;
+    text-align: center;
+
+    color: var(--cream);
+    font-family: 'Dancing Script', cursive;
+    font-size: 1.6rem;
+}
+
+.memory-content {
+    min-width: 0;
+}
+
+.month-label {
+    display: inline-block;
+    color: #8f0000;
+    font-size: .95rem;
+    font-weight: 700;
+    letter-spacing: 2px;
+    margin-bottom: 14px;
+}
+
+.memory-content h2 {
+    font-size: clamp(1.8rem,3vw,2.5rem);
+    color: var(--deep-maroon);
+    margin-bottom: 22px;
+    line-height: 1.3;
+}
+
+.memory-content p {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: clamp(1.2rem,1.7vw,1.55rem);
+    line-height: 1.8;
+    color: #59434c;
+    margin-bottom: 17px;
+}
+
+.special-line {
+    color: var(--maroon) !important;
+    font-weight: 700;
+}
+
+.recap-end {
+    text-align: center;
+    padding: 40px 15px;
+    color: white;
+}
+
+.recap-end h2 {
+    font-size: clamp(2rem,4vw,3rem);
+    margin-bottom: 15px;
+}
+
+.recap-end p {
+    margin-bottom: 25px;
+    font-size: 1.1rem;
+}
+
+/* =================================
+   PHOTO RECAP FRAMES
+================================= */
+
+.recap-section {
+    background: #650000;
+}
+
+.recap-grid {
+    width: 100%;
+    max-width: 1250px;
+    margin: auto;
+
+    display: grid;
+    grid-template-columns: repeat(3,minmax(0,1fr));
+    gap: 35px;
+}
+
+.photo-frame {
+    padding: 14px 14px 40px;
+    background: #fffdf9;
+
+    box-shadow: 0 12px 25px rgba(0,0,0,.16);
+
+    transform: rotate(-2deg);
+    transition: .3s ease;
+}
+
+.photo-frame:nth-child(even) {
+    transform: rotate(2deg);
+}
+
+.photo-frame:hover {
+    transform: rotate(0) translateY(-8px);
+}
+
+.photo-frame img {
+    width: 100%;
+    height: 280px;
+    object-fit: contain;
+    background: #800000;
+    display: block;
+}
+
+.photo-frame p {
+    margin-top: 15px;
+    text-align: center;
+    color: var(--deep-maroon);
+    font-family: 'Dancing Script', cursive;
+    font-size: 1.7rem;
+}
+
+.collage-message {
+    max-width: 800px;
+    margin: 70px auto 0;
+    text-align: center;
+    padding: 35px 25px;
+    background: rgba(255,255,255,.12);
+    border: 1px solid rgba(255,255,255,.3);
+    border-radius: 25px;
+    color: white;
+}
+
+.collage-message h2 {
+    font-size: clamp(2rem,4vw,3rem);
+    margin-bottom: 15px;
+}
+
+.collage-message p {
+    line-height: 1.8;
+    margin-bottom: 25px;
+    color: #f5dfe6;
+}
+
+/* =================================
+   FINAL QUESTION
+================================= */
+
+.final-section {
+    background: linear-gradient(
+        135deg,
+        #700000,
+        #420000
+    );
+    text-align: center;
+}
+
+.final-box {
+    max-width: 900px;
+    margin: auto;
+    padding: 50px 35px;
+    border-radius: 25px;
+
+    background: rgba(255,255,255,.88);
+    box-shadow: 0 12px 35px rgba(0,0,0,.12);
+}
+
+.final-box .small-label {
+    color: var(--rose);
+}
+
+.final-box h2.telugu-question {
+    font-family: 'Caveat', cursive;
+    font-size: clamp(2.5rem,5.5vw,4rem);
+    font-weight: 700;
+    line-height: 1.2;
+    color: var(--deep-maroon);
+    margin-bottom: 22px;
+}
+
+.final-box p {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 1.5rem;
+    line-height: 1.8;
+    margin-bottom: 18px;
+}
+
+/* =================================
+   SPECIAL LETTER
+================================= */
+
+.reply-content {
+    display: none;
+    max-width: 1000px;
+    margin: 45px auto 0;
+    padding: clamp(25px,4vw,45px);
+
+    background: white;
+    border-radius: 22px;
+
+    text-align: center;
+
+    box-shadow: 0 10px 30px rgba(0,0,0,.13);
+}
+
+.reply-content.show {
+    display: block;
+    animation: replyFade .9s ease both;
+}
+
+@keyframes replyFade {
+    from {
+        opacity: 0;
+        transform: translateY(25px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.envelope {
+    font-size: 4rem;
+    margin-bottom: 15px;
+}
+
+.reply-content > .small-label {
+    color: var(--rose);
+}
+
+.reply-content > h2 {
+    font-size: clamp(2rem,4vw,3.2rem);
+    color: var(--deep-maroon);
+    margin-bottom: 15px;
+}
+
+.letter-intro {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 1.4rem;
+    margin-bottom: 30px;
+}
+
+.conversation {
+    text-align: left;
+    background: #fff5f7;
+    border-radius: 18px;
+    padding: clamp(18px,3vw,30px);
+    border: 1px solid #f0dce3;
+}
+
+.question {
+    background: #e7e2e7;
+    border-radius: 18px 18px 18px 4px;
+    padding: 20px;
+    font-size: 1.2rem;
+    line-height: 1.7;
+    margin-bottom: 25px;
+    color: #51444d;
+}
+
+.reply-heading {
+    font-family: 'Dancing Script', cursive;
+    font-size: 2rem;
+    color: #a35c83;
+    margin-bottom: 15px;
+}
+
+.letter-text {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 1.4rem;
+    line-height: 1.9;
+    white-space: pre-line;
+    color: #594a4f;
+}
+
+/* FINAL VIDEO */
+
+.last-video-heading {
+    text-align: center;
+    margin: 55px 0 25px;
+}
+
+.last-video-heading h2 {
+    font-size: clamp(2rem,4vw,3rem);
+    color: var(--deep-maroon);
+    margin-bottom: 15px;
+}
+
+.last-video-heading p {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 1.35rem;
+    line-height: 1.8;
+    color: #59434c;
+}
+
+.reply-video {
+    width: 100%;
+    margin: auto;
+    padding: 12px;
+
+    background: #fff8f5;
+    border: 1px solid #ead2d9;
+    border-radius: 20px;
+
+    box-shadow: 0 12px 30px rgba(0,0,0,.12);
+}
+
+.reply-video video {
+    width: 100%;
+    max-height: 75vh;
+    display: block;
+    border-radius: 12px;
+    background: #1e1519;
+}
+
+.replay-button {
+    margin-top: 25px;
+}
+
+.video-footer {
+    margin-top: 25px;
+    color: var(--rose);
+    font-family: 'Dancing Script', cursive;
+    font-size: 1.7rem;
+}
+
+/* =================================
+   FOOTER
+================================= */
+
+footer {
+    padding: 35px 20px;
+    text-align: center;
+    background: var(--deep-maroon);
+    color: var(--cream);
+    font-family: 'Dancing Script', cursive;
+    font-size: 1.7rem;
+}
+
+.footer-small {
+    margin-top: 8px;
+    font-family: 'DM Sans', sans-serif;
+    font-size: .9rem;
+    letter-spacing: 1px;
+    opacity: .8;
+}
+
+/* =================================
+   TABLET RESPONSIVENESS
+================================= */
+
+@media (max-width: 1100px) {
+
+    .video-music-layout {
+        grid-template-columns:
+            minmax(0,1fr)
+            minmax(0,.9fr);
+        gap: 22px;
+    }
+
+    .cassette-area {
+        padding: 25px 15px;
+    }
+
+    .cassette {
+        max-width: 380px;
+    }
+
+    .cd {
+        width: 125px;
+        height: 125px;
+    }
+
+    .memory-card {
+        gap: 30px;
+        padding: 25px;
+    }
+
+    .memory-image img {
+        height: 420px;
+    }
+}
+
+/* =================================
+   MOBILE RESPONSIVENESS
+================================= */
+
+@media (max-width: 850px) {
+
+    .video-music-layout {
+        grid-template-columns: 1fr;
+        max-width: 750px;
+        gap: 30px;
+    }
+
+    .cassette-area {
+        width: 100%;
+        max-width: 750px;
+        margin: auto;
+        padding: 35px 25px;
+    }
+
+    .cassette {
+        max-width: 480px;
+    }
+
+    .cd {
+        width: 145px;
+        height: 145px;
+    }
+
+    .memory-card,
+    .memory-card:nth-of-type(even) {
+        grid-template-columns: 1fr;
+        padding: 22px;
+        gap: 30px;
+        margin-bottom: 45px;
+    }
+
+    .memory-card:nth-of-type(even) .memory-image {
+        order: 0;
+    }
+
+    .memory-image img {
+        height: 430px;
+    }
+
+    .recap-grid {
+        grid-template-columns: repeat(2,minmax(0,1fr));
+    }
+}
+
+@media (max-width: 600px) {
+
+    section {
+        padding: 60px 5%;
+    }
+
+    #openingScreen {
+        background-position: center;
+        padding: 20px;
+    }
+
+    .cover-content {
+        padding: 25px 18px;
+        border-radius: 20px;
+    }
+
+    .cover-content h1 {
+        font-size: clamp(2.5rem,10vw,3.8rem);
+    }
+
+    .cover-content p {
+        font-size: 1.5rem;
+    }
+
+    .intro-content {
+        padding: 32px 20px;
+        border-radius: 22px;
+    }
+
+    .intro-section h1 {
+        font-size: clamp(2.3rem,10vw,3.5rem);
+    }
+
+    .intro-section p {
+        font-size: 1.4rem;
+    }
+
+    .section-heading h2 {
+        font-size: clamp(1.9rem,8vw,2.7rem);
+    }
+
+    .section-heading p {
+        font-size: 1rem;
+    }
+
+    .video-section {
+        padding: 55px 5%;
+    }
+
+    .cassette-area {
+        padding: 25px 15px;
+        gap: 23px;
+    }
+
+    .cassette {
+        max-width: 440px;
+        padding: 14px;
+    }
+
+    .reel {
+        width: 48px;
+        height: 48px;
+    }
+
+    .cd {
+        width: 115px;
+        height: 115px;
+    }
+
+    .cd-container {
+        gap: 12px;
+    }
+
+    .cd-text {
+        font-size: .85rem;
+    }
+
+    .cd-text strong {
+        font-size: 1.7rem;
+    }
+
+    .memory-card {
+        padding: 17px;
+        gap: 25px;
+    }
+
+    .memory-image img {
+        height: 350px;
+    }
+
+    .memory-content h2 {
+        font-size: 2rem;
+    }
+
+    .memory-content p {
+        font-size: 1.25rem;
+        line-height: 1.75;
+    }
+
+    .recap-grid {
+        grid-template-columns: 1fr;
+        max-width: 430px;
+        gap: 28px;
+    }
+
+    .photo-frame img {
+        height: 300px;
+    }
+
+    .final-box {
+        padding: 32px 20px;
+    }
+
+    .final-box h2.telugu-question {
+        font-size: 2.6rem;
+    }
+
+    .final-box p {
+        font-size: 1.3rem;
+    }
+
+    .reply-content {
+        padding: 22px 15px;
+    }
+
+    .question,
+    .letter-text {
+        font-size: 1.2rem;
+    }
+
+    .timer {
+        gap: 9px;
+    }
+
+    .timer div {
+        min-width: 42%;
+        padding: 14px 8px;
+    }
+
+    .countdown-content {
+        padding: 25px 15px;
+    }
+
+    .main-button {
+        max-width: 100%;
+        padding: 14px 20px;
+        font-size: .95rem;
+    }
+}
+
+/* =================================
+   SMALL PHONES
+================================= */
+
+@media (max-width: 380px) {
+
+    .cover-content h1 {
+        font-size: 2.3rem;
+    }
+
+    .cover-content p {
+        font-size: 1.25rem;
+    }
+
+    .cassette {
+        padding: 10px;
+    }
+
+    .reel {
+        width: 40px;
+        height: 40px;
+    }
+
+    .cd {
+        width: 95px;
+        height: 95px;
+    }
+
+    .cd-text {
+        font-size: .78rem;
+    }
+
+    .memory-image img {
+        height: 290px;
+    }
+
+    .timer span {
+        font-size: 1.8rem;
+    }
+}
+
+/* =================================
+   REDUCED MOTION
+================================= */
+
+@media (prefers-reduced-motion: reduce) {
+
+    *,
+    *::before,
+    *::after {
+        scroll-behavior: auto !important;
+        animation-duration: .01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: .01ms !important;
+    }
+}
+
+/* =================================
+   CINEMATIC FINAL SURPRISE
+================================= */
+
+#cinemaSurprise {
+    display: none;
+    position: fixed;
+    inset: 0;
+    z-index: 9998;
+    min-height: 100vh;
+    min-height: 100svh;
+    width: 100%;
+    background:
+        radial-gradient(ellipse at center, rgba(115, 20, 48, 0.45), transparent 65%),
+        linear-gradient(135deg, #10070b, #300b1b, #10070b);
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 25px;
+    overflow: hidden;
+    opacity: 0;
+    transition: opacity 1.5s ease;
+}
+
+#cinemaSurprise.show {
+    display: flex;
+    opacity: 1;
+}
+
+.cinema-lights {
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    background:
+        radial-gradient(ellipse at 10% 0%, rgba(255, 190, 120, 0.16), transparent 35%),
+        radial-gradient(ellipse at 90% 0%, rgba(255, 190, 120, 0.13), transparent 35%);
+    animation: cinemaGlow 4s ease-in-out infinite alternate;
+}
+
+@keyframes cinemaGlow {
+    from { opacity: 0.45; }
+    to { opacity: 1; }
+}
+
+.cinema-content {
+    position: relative;
+    z-index: 2;
+    max-width: 750px;
+    animation: cinemaAppear 2s ease both;
+}
+
+@keyframes cinemaAppear {
+    from {
+        opacity: 0;
+        transform: translateY(35px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.cinema-small-text {
+    color: #d9a2ad;
+    letter-spacing: 6px;
+    font-size: 12px;
+    margin-bottom: 25px;
+}
+
+.cinema-content h1 {
+    color: #fff1f3;
+    font-family: Georgia, serif;
+    font-size: clamp(30px, 5vw, 58px);
+    font-weight: normal;
+    line-height: 1.3;
+    text-shadow: 0 0 25px rgba(255, 160, 180, 0.3);
+    margin-bottom: 18px;
+}
+
+.cinema-subtitle {
+    color: #d9b8c0;
+    font-family: Georgia, serif;
+    font-size: 17px;
+    margin-bottom: 40px;
+}
+
+#cinemaRevealButton {
+    border: 1px solid rgba(255, 210, 220, 0.7);
+    border-radius: 50px;
+    padding: 17px 35px;
+    background: linear-gradient(135deg, #8d2949, #4b1029);
+    color: #fff5f6;
+    font-family: Georgia, serif;
+    font-size: 19px;
+    cursor: pointer;
+    box-shadow: 0 0 25px rgba(190, 70, 110, 0.3);
+    transition: 0.4s ease;
+}
+
+#cinemaRevealButton:hover {
+    transform: scale(1.07);
+    box-shadow: 0 0 40px rgba(255, 130, 170, 0.5);
+}
+
+#cinemaRevealButton span {
+    color: #ffb5c6;
+    margin-left: 8px;
+}
+
+/* =================================
+   FINAL MOVIE THEATRE
+================================= */
+
+#finalCinema {
+    display: none;
+    position: fixed;
+    inset: 0;
+    z-index: 9999;
+    min-height: 100vh;
+    min-height: 100svh;
+    width: 100%;
+    background:
+        radial-gradient(ellipse at center, #35101e 0%, #15070d 65%, #050304 100%);
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+    padding: 25px;
+    opacity: 0;
+    transition: opacity 1.5s ease;
+}
+
+#finalCinema.show {
+    display: flex;
+    opacity: 1;
+}
+
+.theatre-curtain {
+    position: absolute;
+    top: 0;
+    width: 17%;
+    height: 100%;
+    z-index: 2;
+    background:
+        repeating-linear-gradient(
+            90deg,
+            #270711 0px,
+            #791c36 18px,
+            #3c0b1b 35px,
+            #17040b 52px
+        );
+    box-shadow: inset 0 0 35px #090205, 0 0 30px #000;
+    transition: transform 2s ease;
+}
+
+.curtain-left {
+    left: 0;
+    border-radius: 0 0 45% 0;
+}
+
+.curtain-right {
+    right: 0;
+    border-radius: 0 0 0 45%;
+}
+
+#finalCinema.show.open-curtains .curtain-left {
+    transform: translateX(-110%);
+}
+
+#finalCinema.show.open-curtains .curtain-right {
+    transform: translateX(110%);
+}
+
+.theatre-content {
+    position: relative;
+    z-index: 3;
+    width: min(900px, 100%);
+    text-align: center;
+}
+
+.theatre-label {
+    color: #e6b6c2;
+    font-family: Georgia, serif;
+    letter-spacing: 6px;
+    font-size: 13px;
+    margin-bottom: 25px;
+}
+
+.movie-screen {
+    width: 100%;
+    padding: 10px;
+    background: linear-gradient(145deg, #5c2637, #16070d, #713047);
+    border: 2px solid rgba(230, 174, 190, 0.6);
+    box-shadow:
+        0 0 25px rgba(255, 160, 190, 0.2),
+        0 0 80px rgba(120, 20, 55, 0.5);
+    border-radius: 5px;
+}
+
+.movie-screen video {
+    display: block;
+    width: 100%;
+    max-height: 70vh;
+    background: #000;
+    object-fit: contain;
+}
+
+.theatre-caption {
+    color: #e9c3cc;
+    font-family: Georgia, serif;
+    font-style: italic;
+    font-size: 16px;
+    margin-top: 25px;
+}
+
+@media (max-width: 600px) {
+    #cinemaSurprise,
+    #finalCinema {
+        padding: 18px;
+    }
+
+    .cinema-small-text {
+        letter-spacing: 4px;
+    }
+
+    .cinema-subtitle {
+        font-size: 15px;
+    }
+
+    #cinemaRevealButton {
+        font-size: 17px;
+        padding: 15px 27px;
+    }
+
+    .theatre-curtain {
+        width: 12%;
+    }
+
+    .movie-screen {
+        padding: 5px;
+    }
+
+    .movie-screen video {
+        max-height: 55vh;
+    }
+
+    .theatre-label {
+        font-size: 10px;
+        letter-spacing: 4px;
+    }
+
+    .theatre-caption {
+        font-size: 14px;
+    }
+}
+
+/* ===== CINEMATIC THEATRE ENHANCEMENTS ===== */
+
+#finalCinema {
+    background:
+        radial-gradient(ellipse at 50% 45%, #4a1428 0%, #210914 48%, #050204 100%);
+}
+
+.cinema-vignette {
+    position: absolute;
+    inset: 0;
+    z-index: 1;
+    pointer-events: none;
+    background:
+        radial-gradient(ellipse at center, transparent 35%, rgba(0,0,0,0.8) 100%);
+}
+
+.cinema-spotlight {
+    position: absolute;
+    top: -30%;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 75%;
+    height: 100%;
+    background: radial-gradient(
+        ellipse at top,
+        rgba(255, 210, 180, 0.17),
+        transparent 70%
+    );
+    filter: blur(20px);
+    pointer-events: none;
+    animation: spotlightGlow 5s ease-in-out infinite alternate;
+}
+
+@keyframes spotlightGlow {
+    from { opacity: 0.4; }
+    to { opacity: 1; }
+}
+
+/* Richer velvet curtains */
+
+.theatre-curtain {
+    width: 19%;
+    background:
+        repeating-linear-gradient(
+            90deg,
+            #17030a 0px,
+            #571127 12px,
+            #9a2949 24px,
+            #4a0c20 38px,
+            #18040b 52px
+        );
+    box-shadow:
+        inset -12px 0 20px rgba(0,0,0,0.6),
+        inset 12px 0 20px rgba(255,150,170,0.08),
+        0 0 45px #000;
+}
+
+.theatre-content {
+    animation: theatreReveal 2s ease both;
+}
+
+@keyframes theatreReveal {
+    from {
+        opacity: 0;
+        transform: scale(0.88) translateY(25px);
+    }
+    to {
+        opacity: 1;
+        transform: scale(1) translateY(0);
+    }
+}
+
+/* Movie screen */
+
+.movie-screen {
+    position: relative;
+    padding: 12px;
+    border: 2px solid #a85b72;
+    background: linear-gradient(145deg, #8d4057, #210914, #6e2b43);
+    box-shadow:
+        0 0 15px rgba(255,180,200,0.25),
+        0 0 55px rgba(190,55,100,0.3),
+        0 20px 60px rgba(0,0,0,0.8);
+}
+
+.movie-screen video {
+    width: 100%;
+    display: block;
+    background: #000;
+    max-height: 68vh;
+    object-fit: contain;
+}
+
+/* Theatre heading and caption */
+
+.theatre-label {
+    color: #f2c4cf;
+    text-shadow: 0 0 15px rgba(255,180,200,0.5);
+    letter-spacing: 5px;
+}
+
+.theatre-caption {
+    color: #f1cbd4;
+    text-shadow: 0 0 12px rgba(255,180,200,0.25);
+}
+
+/* Watch Again button */
+
+#watchAgainButton {
+    display: none;
+    margin: 25px auto 0;
+    padding: 14px 32px;
+    border: 1px solid #dca0b1;
+    border-radius: 40px;
+    background: linear-gradient(135deg, #8f2949, #3c0c20);
+    color: #fff3f5;
+    font-family: Georgia, serif;
+    font-size: 17px;
+    cursor: pointer;
+    box-shadow: 0 0 25px rgba(210,90,130,0.3);
+    transition: all 0.4s ease;
+}
+
+#watchAgainButton.show {
+    display: block;
+    animation: replayAppear 1.2s ease both;
+}
+
+@keyframes replayAppear {
+    from {
+        opacity: 0;
+        transform: translateY(15px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+#watchAgainButton:hover {
+    transform: scale(1.08);
+    box-shadow: 0 0 35px rgba(255,140,180,0.6);
+}
+
+/* Mobile adjustments */
+
+@media (max-width: 600px) {
+    .theatre-curtain {
+        width: 13%;
+    }
+
+    .movie-screen {
+        padding: 5px;
+    }
+
+    .movie-screen video {
+        max-height: 55vh;
+    }
+
+    .theatre-label {
+        font-size: 10px;
+        letter-spacing: 3px;
+    }
+
+    #watchAgainButton {
+        font-size: 15px;
+        padding: 12px 25px;
+    }
+}
+
+/* ==========================================
+   FINAL RESPONSIVE SIZE FIX
+========================================== */
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    width: 100%;
+    max-width: 100%;
+    overflow-x: clip;
+}
+
+body {
+    width: 100%;
+    max-width: 100%;
+    margin: 0;
+    overflow-x: clip;
+}
+
+img,
+video {
+    max-width: 100%;
+}
+
+/* COVER SCREEN */
+
+#openingScreen {
+    width: 100%;
+    min-height: 100vh;
+    min-height: 100svh;
+    padding: 24px;
+}
+
+.cover-content {
+    width: min(100%, 760px);
+    margin: auto;
+    padding: clamp(22px, 4vw, 48px);
+}
+
+.cover-content h1 {
+    font-size: clamp(2rem, 5vw, 3.8rem);
+    line-height: 1.2;
+}
+
+.cover-content p {
+    font-size: clamp(1.15rem, 2.5vw, 1.8rem);
+}
+
+/* MAIN CONTENT WIDTH */
+
+#experience {
+    width: 100%;
+    max-width: 100%;
+}
+
+section {
+    width: 100%;
+    padding: clamp(45px, 6vw, 80px)
+             clamp(14px, 4vw, 55px);
+}
+
+.video-music-layout {
+    width: 100%;
+    max-width: 1450px;
+    margin: auto;
+}
+
+.memory-card {
+    width: 100%;
+    max-width: 1200px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.memory-image img {
+    width: 100%;
+    height: clamp(260px, 35vw, 430px);
+    object-fit: contain;
+}
+
+.recap-grid {
+    width: 100%;
+    max-width: 1100px;
+    margin: auto;
+}
+
+.photo-frame img {
+    width: 100%;
+    height: clamp(220px, 25vw, 300px);
+    object-fit: contain;
+}
+
+/* VIDEOS */
+
+.reply-video,
+.main-video-frame,
+.movie-screen {
+    width: 100%;
+    min-width: 0;
+}
+
+.reply-video video,
+.main-video-frame video,
+.movie-screen video {
+    display: block;
+    width: 100%;
+    max-width: 100%;
+    object-fit: contain;
+}
+
+/* TABLETS */
+
+@media (max-width: 850px) {
+
+    #openingScreen {
+        padding: 20px;
+    }
+
+    .cover-content {
+        width: 100%;
+        max-width: 650px;
+    }
+
+    .video-music-layout {
+        grid-template-columns: 1fr;
+    }
+
+    .memory-card,
+    .memory-card:nth-of-type(even) {
+        grid-template-columns: 1fr;
+        width: 100%;
+    }
+
+    .memory-card:nth-of-type(even) .memory-image {
+        order: 0;
+    }
+
+    .recap-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+/* MOBILE PHONES */
+
+@media (max-width: 600px) {
+
+    #openingScreen {
+        min-height: 100svh;
+        padding: 16px;
+    }
+
+    .cover-content {
+        width: 100%;
+        padding: 25px 17px;
+        border-radius: 18px;
+    }
+
+    .cover-content h1 {
+        font-size: clamp(1.9rem, 8vw, 2.8rem);
+    }
+
+    .cover-content p {
+        font-size: clamp(1.05rem, 4.5vw, 1.35rem);
+    }
+
+    section {
+        padding: 42px 15px;
+    }
+
+    .intro-section {
+        min-height: 75svh;
+    }
+
+    .section-heading {
+        margin-bottom: 30px;
+    }
+
+    .video-music-layout {
+        gap: 22px;
+    }
+
+    .main-video-frame {
+        padding: 7px;
+    }
+
+    .cassette-area {
+        padding: 22px 12px;
+    }
+
+    .memory-card {
+        padding: 14px;
+        gap: 20px;
+    }
+
+    .memory-image img {
+        height: clamp(230px, 75vw, 340px);
+    }
+
+    .memory-content h2 {
+        font-size: 1.7rem;
+    }
+
+    .memory-content p {
+        font-size: 1.1rem;
+    }
+
+    .recap-grid {
+        grid-template-columns: 1fr;
+        max-width: 400px;
+    }
+
+    .photo-frame img {
+        height: 270px;
+    }
+
+    .final-box {
+        width: 100%;
+        padding: 25px 15px;
+    }
+
+    .reply-content {
+        width: 100%;
+        padding: 18px 12px;
+    }
+
+    .reply-video {
+        padding: 6px;
+    }
+
+    #finalCinema,
+    #cinemaSurprise {
+        padding: 12px;
+    }
+
+    .theatre-content {
+        width: 100%;
+    }
+
+    .movie-screen video {
+        max-height: 55svh;
+    }
+
+    button {
+        max-width: 100%;
+    }
+}
+
+/* VERY SMALL PHONES */
+
+@media (max-width: 380px) {
+
+    .cover-content {
+        padding: 20px 13px;
+    }
+
+    .cover-content h1 {
+        font-size: 1.9rem;
+    }
+
+    .cover-content p {
+        font-size: 1.05rem;
+    }
+
+    .memory-image img {
+        height: 230px;
+    }
+
+    .cd {
+        width: 90px;
+        height: 90px;
+    }
+}
+/* =====================================
+   CINEMATIC LETTER SURPRISE
+===================================== */
+
+#cinematicLetter {
+    display: none;
+    position: relative;
+    min-height: 100vh;
+    width: 100%;
+    overflow: hidden;
+    background:
+        radial-gradient(ellipse at center, #4a101f 0%, #25050e 55%, #090207 100%);
+    color: #f5dfc1;
+    text-align: center;
+    padding: 65px 20px 90px;
+    box-sizing: border-box;
+    font-family: Georgia, serif;
+}
+
+#cinematicLetter.active {
+    display: block;
+    animation: cinemaBackground 3s ease;
+}
+
+@keyframes cinemaBackground {
+    from {
+        opacity: 0;
+        filter: brightness(0);
+    }
+    to {
+        opacity: 1;
+        filter: brightness(1);
+    }
+}
+
+/* INTRO MESSAGE */
+
+.letter-intro {
+    opacity: 0;
+    transform: translateY(25px);
+    transition: 2s ease;
+}
+
+#cinematicLetter.active .letter-intro {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.intro-small {
+    font-size: 11px;
+    letter-spacing: 5px;
+    color: #d7ad76;
+    margin-bottom: 25px;
+}
+
+.letter-intro h1 {
+    font-size: clamp(27px, 5vw, 48px);
+    font-weight: normal;
+    line-height: 1.5;
+    font-style: italic;
+    color: #f8e9d2;
+    text-shadow: 0 0 25px #c38c5940;
+}
+
+.intro-bottom {
+    font-size: 14px;
+    color: #d4b69a;
+    margin-top: 25px;
+    letter-spacing: 1px;
+}
+
+/* ENVELOPE */
+
+.letter-envelope-area {
+    margin: 100px auto 40px;
+    opacity: 0;
+    transform: translateY(40px) scale(.8);
+    transition: 1.8s ease;
+}
+
+#cinematicLetter.active .letter-envelope-area {
+    animation: envelopeArrival 2s 1.8s forwards;
+}
+
+@keyframes envelopeArrival {
+    to {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+    }
+}
+
+.envelope-wrapper {
+    perspective: 1000px;
+    width: min(400px, 85vw);
+    margin: auto;
+}
+
+.envelope-body {
+    position: relative;
+    width: 100%;
+    height: 245px;
+    background: #d7b78b;
+    border-radius: 5px;
+    box-shadow:
+        0 20px 60px #0009,
+        0 0 35px #d7ad7640;
+}
+
+.envelope-back {
+    position: absolute;
+    inset: 0;
+    background: #d7b78b;
+    border-radius: 5px;
+}
+
+.letter-inside {
+    position: absolute;
+    width: 85%;
+    height: 85%;
+    top: 5%;
+    left: 7.5%;
+    background: #f8e9ce;
+    color: #692b35;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-style: italic;
+    font-size: 24px;
+    transition: transform 1.5s ease;
+}
+
+.envelope-front {
+    position: absolute;
+    inset: 0;
+    background: #c9a477;
+    clip-path: polygon(0 0, 50% 58%, 100% 0, 100% 100%, 0 100%);
+    z-index: 3;
+}
+
+.envelope-flap {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(145deg, #eed9b5, #c8a478);
+    clip-path: polygon(0 0, 100% 0, 50% 62%);
+    transform-origin: top;
+    transition: transform 1.2s ease;
+    z-index: 4;
+}
+
+.wax-seal {
+    position: absolute;
+    width: 62px;
+    height: 62px;
+    border-radius: 50%;
+    left: 50%;
+    top: 49%;
+    transform: translate(-50%, -50%);
+    background: radial-gradient(circle at 30% 25%, #c64a59, #690a20 75%);
+    border: 3px solid #a9434e;
+    box-shadow: 0 5px 15px #0007;
+    z-index: 5;
+    color: #ffe0c5;
+    font-size: 29px;
+    display: grid;
+    place-items: center;
+    transition: .5s ease;
+}
+
+.envelope-body.open .envelope-flap {
+    transform: rotateX(180deg);
+}
+
+.envelope-body.open .wax-seal {
+    opacity: 0;
+    transform: translate(-50%, -50%) scale(2);
+}
+
+.envelope-body.open .letter-inside {
+    transform: translateY(-110px);
+}
+
+.envelope-caption {
+    margin-top: 35px;
+    font-size: 15px;
+    font-style: italic;
+    color: #dfc29f;
+}
+
+#openCinematicLetter {
+    margin-top: 20px;
+    background: transparent;
+    border: 1px solid #d7ad76;
+    color: #f8e9d2;
+    padding: 14px 30px;
+    border-radius: 40px;
+    font-family: Georgia, serif;
+    font-size: 15px;
+    cursor: pointer;
+    transition: .4s;
+}
+
+#openCinematicLetter:hover {
+    background: #7e263b;
+    box-shadow: 0 0 25px #d7ad7650;
+    transform: scale(1.05);
+}
+
+/* LETTER PAPER */
+
+.cinematic-letter-paper {
+    display: none;
+    max-width: 850px;
+    width: 100%;
+    margin: 65px auto 0;
+    background:
+        linear-gradient(135deg, #fff3d9, #e8d0a7);
+    color: #482c24;
+    text-align: left;
+    padding: clamp(25px, 6vw, 65px);
+    box-sizing: border-box;
+    border: 1px solid #b89b70;
+    box-shadow:
+        0 25px 80px #0009,
+        0 0 30px #e6c49a25;
+    opacity: 0;
+}
+
+.cinematic-letter-paper.show {
+    display: block;
+    animation: paperReveal 2s forwards;
+}
+
+@keyframes paperReveal {
+    from {
+        opacity: 0;
+        transform: translateY(80px) scale(.93);
+        filter: blur(10px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+        filter: blur(0);
+    }
+}
+
+/* PAPER HEADING */
+
+.paper-top {
+    text-align: center;
+    border-bottom: 1px solid #bba17d;
+    padding-bottom: 30px;
+    margin-bottom: 35px;
+}
+
+.paper-top span {
+    font-size: 10px;
+    letter-spacing: 5px;
+    color: #95704d;
+}
+
+.paper-top h2 {
+    font-size: clamp(30px, 5vw, 43px);
+    font-weight: normal;
+    font-style: italic;
+    color: #762c3d;
+    margin: 22px 0 12px;
+}
+
+.paper-top p {
+    font-size: 12px;
+    color: #987d60;
+}
+
+.paper-heart {
+    font-size: 30px;
+    color: #9b3048;
+    margin-top: 15px;
+}
+
+/* LETTER TEXT */
+
+.paper-content {
+    font-size: 16px;
+    line-height: 2;
+    font-family: Georgia, serif;
+    white-space: normal;
+}
+
+.paper-content p {
+    margin-bottom: 25px;
+}
+
+.letter-highlight {
+    text-align: center;
+    color: #872e45;
+    font-size: 20px;
+    font-style: italic;
+    margin: 35px 0 !important;
+}
+
+.letter-final-question {
+    text-align: center;
+    color: #85273e;
+    font-size: clamp(21px, 4vw, 29px);
+    font-style: italic;
+    font-weight: bold;
+    line-height: 1.7;
+    margin: 45px 0 !important;
+}
+
+/* PAPER FOOTER */
+
+.paper-footer {
+    border-top: 1px solid #bba17d;
+    margin-top: 45px;
+    padding-top: 25px;
+    display: flex;
+    justify-content: space-between;
+    color: #997654;
+    font-style: italic;
+}
+
+/* MOBILE */
+
+@media (max-width: 600px) {
+
+    #cinematicLetter {
+        padding: 55px 15px 60px;
+    }
+
+    .letter-envelope-area {
+        margin-top: 75px;
+    }
+
+    .envelope-body {
+        height: 210px;
+    }
+
+    .paper-content {
+        font-size: 14px;
+        line-height: 1.9;
+    }
+
+    .letter-highlight {
+        font-size: 17px;
+    }
+
+    .cinematic-letter-paper {
+        padding: 25px 20px;
+    }
+
+}
+
+/* ==============================================
+   LUXURY VINTAGE YEARBOOK REDESIGN
+   MAROON • ANTIQUE CREAM • OLD GOLD
+============================================== */
+
+:root {
+    --cream: #f5ead6;
+    --maroon: #800000;
+    --deep-maroon: #3b0711;
+    --rose: #a85b68;
+    --gold: #c6a269;
+    --dark: #38251e;
+    --paper: #f6ecd9;
+    --paper-dark: #e6d3b4;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 20px;
+}
+
+body {
+    background: var(--maroon);
+    color: var(--dark);
+    font-family: 'DM Sans', sans-serif;
+}
+
+/* VINTAGE TEXT DETAILS */
+
+h1, h2, h3 {
+    font-family: 'Cormorant Garamond', serif;
+}
+
+.small-label {
+    color: var(--gold);
+    letter-spacing: 4px;
+    font-size: .85rem;
+}
+
+/* ==============================================
+   OPENING COVER
+============================================== */
+
+#openingScreen {
+    background-color: var(--maroon);
+    background-image:
+        linear-gradient(rgba(35,0,0,.12), rgba(35,0,0,.12)),
+        url('assets/cover.jpeg');
+
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+
+.cover-content {
+    max-width: 850px;
+    background: rgba(248,239,220,.91);
+    border: 1px solid var(--gold);
+    border-radius: 4px;
+    box-shadow:
+        0 25px 70px rgba(0,0,0,.35),
+        inset 0 0 0 7px rgba(198,162,105,.13);
+    color: var(--deep-maroon);
+}
+
+.cover-content h1 {
+    font-family: 'Cormorant Garamond', serif;
+    font-weight: 700;
+    letter-spacing: -1px;
+    color: var(--deep-maroon);
+}
+
+.cover-content p {
+    color: #70404a;
+    font-family: 'Dancing Script', cursive;
+}
+
+/* ==============================================
+   INTRODUCTION
+============================================== */
+
+.intro-section {
+    background:
+        radial-gradient(ellipse at top, #9a303d, transparent 65%),
+        linear-gradient(145deg, #800000, #420008);
+}
+
+.intro-content {
+    background: var(--paper);
+    border: 1px solid var(--gold);
+    border-radius: 5px;
+    box-shadow: 0 25px 65px rgba(0,0,0,.25);
+}
+
+.intro-section h1 {
+    color: var(--deep-maroon);
+    font-family: 'Cormorant Garamond', serif;
+}
+
+.intro-section p {
+    color: #62433b;
+}
+
+/* ==============================================
+   BUTTONS
+============================================== */
+
+.main-button {
+    background: linear-gradient(135deg, #7c1727, #42000a);
+    color: var(--cream);
+    border: 1px solid var(--gold);
+    border-radius: 3px;
+    letter-spacing: .5px;
+    box-shadow: 0 8px 22px rgba(0,0,0,.17);
+}
+
+.main-button:hover {
+    background: var(--paper);
+    color: var(--deep-maroon);
+    border-color: var(--gold);
+}
+
+/* ==============================================
+   SECTION HEADINGS
+============================================== */
+
+.section-heading h2 {
+    font-family: 'Cormorant Garamond', serif;
+    color: var(--cream);
+    font-size: clamp(2.3rem, 5vw, 3.8rem);
+    font-weight: 600;
+}
+
+.section-heading p {
+    color: #ead8c3;
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 1.25rem;
+}
+
+/* ==============================================
+   MUSIC SECTION
+============================================== */
+
+.video-section {
+    background:
+        linear-gradient(140deg, #800000, #4b0008);
+}
+
+.main-video-frame {
+    background: var(--paper);
+    border: 1px solid var(--gold);
+    border-radius: 5px;
+    padding: 12px;
+}
+
+.cassette-area {
+    background: rgba(246,236,217,.09);
+    border: 1px solid rgba(198,162,105,.7);
+    border-radius: 5px;
+}
+
+.music-heading h3 {
+    font-family: 'Dancing Script', cursive;
+    color: var(--cream);
+}
+
+.cassette {
+    border-color: var(--gold);
+}
+
+.playing-status {
+    color: var(--cream);
+    font-family: 'Cormorant Garamond', serif;
+}
+
+/* ==============================================
+   MEMORY CHAPTERS
+============================================== */
+
+.memories-section {
+    background:
+        linear-gradient(180deg, #800000, #5a0008);
+}
+
+.memory-card {
+    background: var(--paper);
+    border: 1px solid var(--gold);
+    border-radius: 4px;
+    padding: clamp(20px, 3vw, 38px);
+    box-shadow:
+        0 20px 50px rgba(0,0,0,.22),
+        inset 0 0 0 5px rgba(198,162,105,.08);
+}
+
+.memory-image {
+    border: 1px solid var(--gold);
+    border-radius: 2px;
+}
+
+.memory-content h2 {
+    font-family: 'Cormorant Garamond', serif;
+    color: var(--deep-maroon);
+    font-weight: 700;
+}
+
+.memory-content p {
+    font-family: 'Cormorant Garamond', serif;
+    color: #574039;
+}
+
+.month-label {
+    color: #9b6d37;
+    letter-spacing: 3px;
+}
+
+/* ==============================================
+   PHOTO RECAP
+============================================== */
+
+.recap-section {
+    background: linear-gradient(145deg, #650000, #3d0008);
+}
+
+.photo-frame {
+    background: var(--paper);
+    border: 1px solid var(--gold);
+    padding: 13px 13px 42px;
+    box-shadow: 0 15px 35px rgba(0,0,0,.3);
+}
+
+.photo-frame p {
+    font-family: 'Dancing Script', cursive;
+    color: var(--deep-maroon);
+}
+
+.collage-message {
+    background: rgba(246,236,217,.10);
+    border: 1px solid var(--gold);
+    border-radius: 4px;
+}
+
+/* ==============================================
+   REPLY SECTION
+============================================== */
+
+.final-section {
+    background:
+        radial-gradient(ellipse at center, #8b1826, transparent 70%),
+        #4b0008;
+}
+
+.final-box {
+    background: var(--paper);
+    border: 1px solid var(--gold);
+    border-radius: 4px;
+    box-shadow: 0 25px 65px rgba(0,0,0,.25);
+}
+
+.final-box h2 {
+    font-family: 'Cormorant Garamond', serif;
+}
+
+.reply-content {
+    background: var(--paper);
+    border: 1px solid var(--gold);
+    border-radius: 4px;
+    box-shadow: 0 25px 60px rgba(0,0,0,.25);
+}
+
+.conversation {
+    background: #eee0c9;
+    border: 1px solid #d3b98e;
+    border-radius: 3px;
+}
+
+.question {
+    background: #e5d5bd;
+    color: #51332d;
+    border-radius: 3px;
+}
+
+.reply-heading {
+    color: #872e45;
+}
+
+.letter-text {
+    color: #49352d;
+    font-family: 'Cormorant Garamond', serif;
+}
+
+.reply-video {
+    background: var(--paper);
+    border: 1px solid var(--gold);
+    border-radius: 4px;
+}
+
+/* ==============================================
+   CINEMATIC SURPRISE SCREEN
+============================================== */
+
+#cinemaSurprise {
+    background:
+        radial-gradient(ellipse at center, #67162b, #1c050c 75%);
+    z-index: 9998;
+}
+
+.cinema-content {
+    max-width: 850px;
+}
+
+.cinema-small-text {
+    color: var(--gold);
+    letter-spacing: 7px;
+    font-family: 'DM Sans', sans-serif;
+}
+
+.cinema-content h1 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: clamp(2.5rem, 6vw, 5rem);
+    font-weight: 500;
+    color: #f7ead8;
+    line-height: 1.25;
+}
+
+.cinema-subtitle {
+    font-family: 'Dancing Script', cursive;
+    font-size: 1.8rem;
+    color: #e4c8a5;
+}
+
+#cinemaRevealButton {
+    background: linear-gradient(145deg, #8a1c32, #3a0611);
+    color: var(--cream);
+    border: 1px solid var(--gold);
+    border-radius: 3px;
+    padding: 18px 40px;
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 1.35rem;
+    box-shadow: 0 12px 35px rgba(0,0,0,.4);
+}
+
+/* ==============================================
+   CINEMATIC MOVIE THEATRE
+============================================== */
+
+#finalCinema {
+    background:
+        radial-gradient(ellipse at center, #48101e, #100408 75%);
+    z-index: 9999;
+}
+
+.theatre-curtain {
+    background:
+        repeating-linear-gradient(
+            90deg,
+            #21030a 0,
+            #651329 14px,
+            #9b2846 27px,
+            #4c0b20 42px,
+            #180208 58px
+        );
+    box-shadow:
+        inset 0 0 40px rgba(0,0,0,.7),
+        0 0 40px rgba(0,0,0,.8);
+}
+
+.theatre-label {
+    color: var(--gold);
+    font-family: 'DM Sans', sans-serif;
+    letter-spacing: 5px;
+}
+
+.movie-screen {
+    background: linear-gradient(145deg, #8b4054, #2b0813);
+    border: 2px solid var(--gold);
+    padding: 12px;
+    box-shadow: 0 0 55px rgba(198,162,105,.18);
+}
+
+.movie-screen video {
+    background: #000;
+    width: 100%;
+    max-height: 70vh;
+    object-fit: contain;
+}
+
+.theatre-caption {
+    color: #e8d2b5;
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 1.35rem;
+}
+
+/* ==============================================
+   CINEMATIC LETTER BACKGROUND
+============================================== */
+
+#cinematicLetter {
+    background:
+        radial-gradient(ellipse at top, #792033, transparent 60%),
+        linear-gradient(145deg, #4a0713, #190308);
+    color: var(--cream);
+    padding-top: 90px;
+    padding-bottom: 100px;
+}
+
+.letter-intro h1 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: clamp(2.2rem, 5vw, 4rem);
+    color: #f6e8d4;
+    font-weight: 500;
+}
+
+.intro-small {
+    color: var(--gold);
+    letter-spacing: 6px;
+}
+
+.intro-bottom {
+    color: #e7cdb0;
+    font-family: 'Dancing Script', cursive;
+    font-size: 1.5rem;
+}
+
+/* ==============================================
+   VINTAGE ENVELOPE
+============================================== */
+
+.envelope-body {
+    background: #d8bb91;
+    border: 1px solid #9c784e;
+    box-shadow:
+        0 25px 70px rgba(0,0,0,.45),
+        inset 0 0 25px rgba(255,255,255,.2);
+}
+
+.envelope-back {
+    background: #d8bb91;
+}
+
+.envelope-front {
+    background: linear-gradient(145deg, #c9a477, #a98457);
+}
+
+.envelope-flap {
+    background: linear-gradient(145deg, #f0dfbf, #b99365);
+}
+
+.letter-inside {
+    background: #fff2d9;
+    color: #691c2c;
+    font-family: 'Dancing Script', cursive;
+    font-size: 1.7rem;
+}
+
+.wax-seal {
+    background: radial-gradient(circle at 30% 25%, #b73749, #5b0719 80%);
+    border: 3px solid #d09a65;
+    box-shadow: 0 5px 20px rgba(0,0,0,.45);
+}
+
+.envelope-caption {
+    color: #e9d3b5;
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 1.3rem;
+}
+
+#openCinematicLetter {
+    background: transparent;
+    border: 1px solid var(--gold);
+    color: var(--cream);
+    border-radius: 3px;
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 1.2rem;
+}
+
+#openCinematicLetter:hover {
+    background: var(--gold);
+    color: var(--deep-maroon);
+}
+
+/* ==============================================
+   ANTIQUE LETTER PAPER
+============================================== */
+
+.cinematic-letter-paper {
+    max-width: 920px;
+    background:
+        linear-gradient(rgba(255,248,231,.96), rgba(238,220,187,.97)),
+        repeating-linear-gradient(
+            0deg,
+            transparent 0 30px,
+            rgba(130,95,60,.06) 31px
+        );
+    color: #463126;
+    border: 1px solid #b79766;
+    outline: 5px solid rgba(198,162,105,.18);
+    box-shadow:
+        0 30px 100px rgba(0,0,0,.5),
+        inset 0 0 60px rgba(140,105,65,.08);
+    border-radius: 2px;
+}
+
+.paper-top {
+    border-bottom: 1px solid #b99b70;
+}
+
+.paper-top span {
+    color: #92734c;
+    letter-spacing: 6px;
+}
+
+.paper-top h2 {
+    color: #720e24;
+    font-family: 'Cormorant Garamond', serif;
+    font-size: clamp(2.5rem, 5vw, 3.5rem);
+}
+
+.paper-top p {
+    color: #8b7151;
+    font-family: 'Cormorant Garamond', serif;
+}
+
+.paper-content {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: clamp(1.05rem, 1.5vw, 1.25rem);
+    line-height: 2;
+    color: #49362d;
+}
+
+.paper-content p {
+    margin-bottom: 24px;
+}
+
+.letter-highlight {
+    color: #81233b;
+    font-family: 'Cormorant Garamond', serif;
+    font-weight: 700;
+}
+
+.letter-final-question {
+    color: #720e24;
+    font-family: 'Cormorant Garamond', serif;
+    font-weight: 700;
+}
+
+.paper-footer {
+    border-top: 1px solid #b99b70;
+    color: #92734c;
+    font-family: 'Dancing Script', cursive;
+    font-size: 1.3rem;
+}
+
+/* ==============================================
+   FOOTER
+============================================== */
+
+footer {
+    background: #350008;
+    border-top: 1px solid var(--gold);
+    color: var(--cream);
+    font-family: 'Dancing Script', cursive;
+}
+
+/* ==============================================
+   ENVELOPE EXIT ANIMATION
+============================================== */
+
+.envelope-disappear {
+    opacity: 0;
+    transform: translateY(-70px) scale(.75);
+    transition: opacity 1s ease, transform 1s ease;
+}
+
+/* ==============================================
+   RESPONSIVE FINISH
+============================================== */
+
+@media (max-width: 850px) {
+
+    .memory-card {
+        border-radius: 3px;
+    }
+
+    .theatre-curtain {
+        width: 12%;
+    }
+
+}
+
+@media (max-width: 600px) {
+
+    #cinematicLetter {
+        padding: 60px 14px;
+    }
+
+    .cinema-content h1 {
+        font-size: 2.4rem;
+    }
+
+    .cinema-small-text {
+        letter-spacing: 3px;
+    }
+
+    .cinema-subtitle {
+        font-size: 1.4rem;
+    }
+
+    .movie-screen {
+        padding: 5px;
+    }
+
+    .movie-screen video {
+        max-height: 55vh;
+    }
+
+    .theatre-curtain {
+        width: 9%;
+    }
+
+    .cinematic-letter-paper {
+        padding: 25px 19px;
+    }
+
+    .paper-content {
+        font-size: 1.05rem;
+        line-height: 1.85;
+    }
+
+    .paper-footer {
+        gap: 12px;
+        flex-wrap: wrap;
+    }
+
+    .envelope-body {
+        height: 210px;
+    }
+
+}
+
+/* ==============================================
+   ACCESSIBILITY
+============================================== */
+
+@media (prefers-reduced-motion: reduce) {
+
+    #cinemaSurprise,
+    #finalCinema,
+    #cinematicLetter,
+    .cinematic-letter-paper,
+    .letter-envelope-area {
+        transition-duration: .01ms !important;
+    }
+
+}
+
+/* =====================================
+   VINTAGE SCRAPBOOK LETTER EXPERIENCE
+===================================== */
+
+#cinematicLetter {
+    position: relative;
+    isolation: isolate;
+    overflow: hidden;
+    min-height: 100vh;
+    padding: 65px 20px 100px;
+
+    background:
+        radial-gradient(ellipse at center, #641322 0%, #390711 55%, #180208 100%);
+
+    color: #f6dfc3;
+}
+
+/* Decorative scrapbook layer */
+
+.scrapbook-decor {
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    pointer-events: none;
+    overflow: hidden;
+}
+
+/* Filmstrip at the top */
+
+.scrapbook-filmstrip {
+    position: absolute;
+    top: 25px;
+    right: -35px;
+    width: 48%;
+    height: 100px;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+
+    color: #e9c49b;
+    font-size: 24px;
+
+    background:
+        linear-gradient(90deg, #21150f, #5a3828, #21150f);
+
+    border-top: 12px dashed #b18a65;
+    border-bottom: 12px dashed #b18a65;
+
+    transform: rotate(9deg);
+    opacity: .75;
+}
+
+/* Vintage photographs */
+
+.scrapbook-photos {
+    position: absolute;
+    top: 180px;
+    left: 3%;
+
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+
+    width: 190px;
+    transform: rotate(-5deg);
+}
+
+.scrapbook-photos img {
+    width: 100%;
+    height: 145px;
+    object-fit: cover;
+
+    padding: 9px;
+    background: #ead3b5;
+
+    border: 1px solid #a77b5c;
+
+    box-shadow: 0 12px 25px #0009;
+}
+
+.scrapbook-photos img:nth-child(2) {
+    transform: rotate(7deg);
+}
+
+.scrapbook-photos img:nth-child(3) {
+    transform: rotate(-4deg);
+}
+
+/* Rose decoration */
+
+.scrapbook-rose {
+    position: absolute;
+    top: 55px;
+    left: 28%;
+
+    font-size: 90px;
+    filter: drop-shadow(0 10px 15px #0009);
+    transform: rotate(-15deg);
+}
+
+/* Cassette decoration */
+
+.scrapbook-cassette {
+    position: absolute;
+    left: 2%;
+    bottom: 35px;
+
+    width: 245px;
+    height: 125px;
+
+    padding: 15px;
+    box-sizing: border-box;
+
+    color: #e7c7a0;
+    background: linear-gradient(145deg, #29201d, #604334);
+
+    border: 3px solid #a58a70;
+    border-radius: 12px;
+
+    box-shadow: 0 15px 30px #0009;
+
+    transform: rotate(-9deg);
+}
+
+.scrapbook-cassette span {
+    display: block;
+    padding: 5px;
+
+    background: #d8b995;
+    color: #48251d;
+
+    font-family: Georgia, serif;
+    font-style: italic;
+    text-align: center;
+    font-size: 15px;
+}
+
+.cassette-holes {
+    margin-top: 18px;
+    text-align: center;
+    font-size: 27px;
+    letter-spacing: 12px;
+}
+
+/* =====================================
+   ANTIQUE LETTER PAPER
+===================================== */
+
+.cinematic-letter-paper {
+    position: relative;
+    z-index: 2;
+
+    max-width: 850px;
+    width: 100%;
+
+    margin: 65px auto 0;
+
+    padding: clamp(30px, 6vw, 75px);
+
+    box-sizing: border-box;
+
+    background:
+        radial-gradient(ellipse at 20% 20%, #fff5df 0%, transparent 50%),
+        linear-gradient(135deg, #f4dfbd, #e9c99e 55%, #f5dfbb);
+
+    color: #48251e;
+
+    border: 2px solid #b18a62;
+
+    box-shadow:
+        0 25px 80px #000a,
+        inset 0 0 35px #a77b4c30;
+
+    text-align: left;
+}
+
+/* Paper inner border */
+
+.cinematic-letter-paper::before {
+    content: "";
+    position: absolute;
+    inset: 12px;
+
+    border: 1px solid #a77c58;
+    pointer-events: none;
+    opacity: .65;
+}
+
+/* Letter heading */
+
+.paper-top {
+    position: relative;
+    text-align: center;
+
+    padding-bottom: 30px;
+    margin-bottom: 35px;
+
+    border-bottom: 1px solid #9b6c50;
+}
+
+.paper-top span {
+    font-family: Georgia, serif;
+    font-size: 12px;
+    letter-spacing: 4px;
+    color: #87553d;
+}
+
+.paper-top h2 {
+    font-family: "Dancing Script", cursive;
+    font-size: clamp(42px, 6vw, 65px);
+    font-weight: normal;
+    color: #651426;
+    margin: 25px 0 15px;
+}
+
+.paper-top p {
+    color: #805b43;
+    font-style: italic;
+}
+
+.paper-heart {
+    color: #8b172b;
+    font-size: 32px;
+}
+
+/* Letter paragraphs */
+
+.paper-content {
+    position: relative;
+
+    font-family: Georgia, serif;
+    font-size: 17px;
+    line-height: 2;
+
+    color: #492b22;
+}
+
+.paper-content p {
+    margin-bottom: 25px;
+}
+
+.paper-content .letter-highlight {
+    color: #78182b;
+    font-family: "Dancing Script", cursive;
+    font-size: 27px;
+    font-weight: bold;
+    text-align: center;
+}
+
+/* Final question */
+
+.letter-final-question {
+    color: #701329;
+    font-family: "Dancing Script", cursive;
+    font-size: clamp(27px, 4vw, 38px);
+    text-align: center;
+}
+
+/* Footer */
+
+.paper-footer {
+    color: #784c36;
+    border-top: 1px solid #a77c58;
+    padding-top: 25px;
+    margin-top: 45px;
+}
+
+/* Envelope gets the same vintage look */
+
+.envelope-body {
+    background: #e6c49b;
+    border: 2px solid #a77b54;
+    box-shadow: 0 20px 60px #0009;
+}
+
+.wax-seal {
+    background: radial-gradient(circle at 30% 25%, #bd3447, #690a20 75%);
+    border-color: #d29b67;
+}
+
+/* =====================================
+   MOBILE RESPONSIVENESS
+===================================== */
+
+@media (max-width: 700px) {
+
+    #cinematicLetter {
+        padding: 45px 12px 65px;
+    }
+
+    .scrapbook-photos {
+        left: -75px;
+        top: 200px;
+        opacity: .35;
+        width: 150px;
+    }
+
+    .scrapbook-rose {
+        left: 5%;
+        top: 35px;
+        font-size: 55px;
+    }
+
+    .scrapbook-filmstrip {
+        width: 65%;
+        height: 65px;
+        font-size: 16px;
+    }
+
+    .scrapbook-cassette {
+        left: -75px;
+        bottom: 15px;
+        opacity: .35;
+        transform: rotate(-9deg) scale(.8);
+    }
+
+    .cinematic-letter-paper {
+        padding: 35px 24px;
+        margin-top: 45px;
+    }
+
+    .paper-content {
+        font-size: 15px;
+        line-height: 1.9;
+    }
+
+    .paper-content .letter-highlight {
+        font-size: 23px;
+    }
+
+    .paper-top h2 {
+        font-size: 42px;
+    }
+}
+
+/* =====================================
+   EXTRA LARGE VINTAGE PHOTO FRAMES
+===================================== */
+
+#cinematicLetter .scrapbook-photos {
+    position: absolute !important;
+
+    top: 120px !important;
+    left: 2% !important;
+
+    width: 320px !important;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    gap: 25px !important;
+
+    opacity: 1 !important;
+    transform: rotate(-5deg);
+    z-index: 3;
+}
+
+#cinematicLetter .scrapbook-photos img {
+    display: block;
+    width: 100% !important;
+    height: 245px !important;
+
+    box-sizing: border-box;
+    padding: 12px !important;
+
+    background: #ead3b5;
+    border: 2px solid #b18a65;
+
+    object-fit: contain !important;
+    object-position: center center !important;
+
+    box-shadow: 0 12px 28px rgba(0,0,0,.55);
+    opacity: 1 !important;
+}
+
+
+#cinematicLetter .scrapbook-photos img:nth-child(1) {
+    transform: rotate(-4deg);
+}
+
+#cinematicLetter .scrapbook-photos img:nth-child(2) {
+    transform: rotate(5deg);
+}
+
+#cinematicLetter .scrapbook-photos img:nth-child(3) {
+    transform: rotate(-3deg);
+}
+
+/* Laptop and tablet */
+
+@media (max-width: 1100px) {
+    #cinematicLetter .scrapbook-photos {
+        width: 240px !important;
+        left: 1% !important;
+    }
+
+    #cinematicLetter .scrapbook-photos img {
+        height: 190px !important;
+    }
+}
+
+/* Mobile */
+
+@media (max-width: 700px) {
+    #cinematicLetter .scrapbook-photos {
+        position: relative !important;
+
+        top: auto !important;
+        left: auto !important;
+
+        width: min(85%, 320px) !important;
+
+        margin: 25px auto;
+
+        transform: none;
+    }
+
+    #cinematicLetter .scrapbook-photos img {
+        height: 220px !important;
+    }
+}
+
+
+/* Reduce surprise screen heading size */
+
+#cinemaSurprise .cinema-content h1 {
+    font-size: clamp(22px, 3vw, 38px) !important;
+    line-height: 1.1;
+    max-width: 750px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
